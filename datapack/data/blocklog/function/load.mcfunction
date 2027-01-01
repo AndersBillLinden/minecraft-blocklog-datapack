@@ -12,6 +12,23 @@ scoreboard objectives add bl.sy dummy
 scoreboard objectives add bl.sz dummy
 scoreboard objectives add bl.sid dummy
 scoreboard objectives add bl.shit dummy
+scoreboard objectives add bl.pn dummy
+scoreboard objectives add bl.p1x dummy
+scoreboard objectives add bl.p1y dummy
+scoreboard objectives add bl.p1z dummy
+scoreboard objectives add bl.p1id dummy
+scoreboard objectives add bl.p2x dummy
+scoreboard objectives add bl.p2y dummy
+scoreboard objectives add bl.p2z dummy
+scoreboard objectives add bl.p2id dummy
+scoreboard objectives add bl.p3x dummy
+scoreboard objectives add bl.p3y dummy
+scoreboard objectives add bl.p3z dummy
+scoreboard objectives add bl.p3id dummy
+scoreboard objectives add bl.p4x dummy
+scoreboard objectives add bl.p4y dummy
+scoreboard objectives add bl.p4z dummy
+scoreboard objectives add bl.p4id dummy
 # One-time cleanup: pack 1.0.0 (MC 26.3) numbered these objectives by position in the block list,
 # which shifts whenever Mojang adds blocks. They are now named after the block (bl.m.stone).
 execute unless score #schema bl matches 2.. run function blocklog:migrate

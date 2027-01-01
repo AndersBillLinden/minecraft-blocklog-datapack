@@ -1,6 +1,6 @@
 {
   "criteria": {
-    "placed": {
+    "b0_0": {
       "trigger": "minecraft:placed_block",
       "conditions": {
         "location": {
@@ -32,12 +32,1044 @@
                   "items": "minecraft:lava_bucket"
                 }
               }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/0"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b0_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/0"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b1_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/1"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b1_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/1"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b2_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/2"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b2_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/2"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b3_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/3"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b3_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/3"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b4_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/4"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b4_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/4"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b5_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/5"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b5_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/5"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b6_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/6"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b6_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/6"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b7_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/7"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b7_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/7"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b8_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b8_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/8"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b9_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/9"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b9_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/9"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b10_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "block": {
+                    "blocks": "#blocklog:id_bit/10"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b10_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:axolotl_bucket",
+                    "minecraft:cod_bucket",
+                    "minecraft:pufferfish_bucket",
+                    "minecraft:salmon_bucket",
+                    "minecraft:sulfur_cube_bucket",
+                    "minecraft:tadpole_bucket",
+                    "minecraft:tropical_fish_bucket",
+                    "minecraft:water_bucket"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": "minecraft:lava_bucket"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "#blocklog:id_bit/10"
+                }
+              }
             }
           ]
         }
       }
     }
   },
+  "requirements": [
+    [
+      "b0_0",
+      "b0_1"
+    ],
+    [
+      "b1_0",
+      "b1_1"
+    ],
+    [
+      "b2_0",
+      "b2_1"
+    ],
+    [
+      "b3_0",
+      "b3_1"
+    ],
+    [
+      "b4_0",
+      "b4_1"
+    ],
+    [
+      "b5_0",
+      "b5_1"
+    ],
+    [
+      "b6_0",
+      "b6_1"
+    ],
+    [
+      "b7_0",
+      "b7_1"
+    ],
+    [
+      "b8_0",
+      "b8_1"
+    ],
+    [
+      "b9_0",
+      "b9_1"
+    ],
+    [
+      "b10_0",
+      "b10_1"
+    ]
+  ],
   "rewards": {
     "function": "blocklog:place/block"
   }

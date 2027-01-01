@@ -1301,3 +1301,4 @@ scoreboard players set @s bl.m.yellow_wool_stairs 0
 scoreboard players set @s bl.m.zombie_head 0
 scoreboard players set @s bl.m.zombie_wall_head 0
 scoreboard players set @s bl.hit 0
+scoreboard players set @s bl.pn 0

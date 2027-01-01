@@ -42,6 +42,24 @@ CENTER = ["#minecraft:small_flowers", "oak_sapling", "spruce_sapling", "birch_sa
           "acacia_sapling", "dark_oak_sapling", "pale_oak_sapling", "cherry_sapling", "poplar_sapling",
           "mangrove_propagule", "brown_mushroom", "red_mushroom", "crimson_fungus", "warped_fungus",
           "crimson_roots", "warped_roots", "dead_bush", "torch", "soul_torch", "copper_torch", "redstone_torch"]
+# Blocks that fill only part of their cell, by name ending: the player can look past them (or stand in them, like an
+# open door), so the look-ray remembers them and goes on to what is behind.
+PARTIAL_ENDINGS = ("door", "fence", "fence_gate", "_wall", "_pane", "bars", "chain", "lantern", "ladder", "vine",
+                   "vines", "vines_plant", "_sign", "_banner", "_button", "lever", "candle", "_bed", "_head", "_skull",
+                   "_stairs", "_slab", "_coral", "_coral_fan", "_wall_fan", "_rod", "wall_torch", "bamboo", "sugar_cane",
+                   "cobweb", "anvil", "short_grass", "tall_grass", "dry_grass", "fern", "bush", "sunflower", "lilac",
+                   "peony", "pitcher_plant", "flower_pot", "bell", "brewing_stand", "campfire", "chest", "hopper",
+                   "cauldron", "grindstone", "lectern", "stonecutter", "scaffolding", "pointed_dripstone", "_cluster",
+                   "_bud", "wheat", "carrots", "potatoes", "beetroots", "nether_wart", "cocoa", "tripwire",
+                   "tripwire_hook", "golem_statue", "glow_lichen", "hanging_roots", "seagrass", "kelp", "kelp_plant",
+                   "chorus_plant", "big_dripleaf", "big_dripleaf_stem", "small_dripleaf", "cactus", "snow",
+                   "cake", "_shelf", "icicle", "sulfur_spike", "ice_crystal", "conduit", "decorated_pot", "sculk_vein",
+                   "resin_clump", "hanging_moss", "shelf_mushroom", "cactus_flower", "nether_sprouts", "_egg",
+                   "sea_pickle", "melon_stem", "pumpkin_stem", "spore_blossom", "fire", "azalea", "enchanting_table",
+                   "daylight_detector", "sculk_sensor", "heavy_core", "red_shrub", "_crop", "dried_ghast")
+PARTIAL_PREFIX = "potted_"
+NOT_PARTIAL = {"sea_lantern", "jack_o_lantern", "powder_snow"}
+SLOTS = 4              # how many such blocks are remembered along the view
 
 
 def fetch(version: str, path: str):
@@ -95,10 +113,14 @@ def main():
     tagv = lambda lst: [b if b.startswith("#") else mc(b) for b in lst if b.startswith("#") or b in idx]
     js(f"data/{NS}/tags/block/thin_floor.json", {"values": tagv(THIN_FLOOR)})
     js(f"data/{NS}/tags/block/center.json", {"values": tagv(CENTER)})
+    js(f"data/{NS}/tags/block/partial.json", {"values": [
+        mc(b) for b in blocks
+        if (b.endswith(PARTIAL_ENDINGS) or b.startswith(PARTIAL_PREFIX)) and b not in NOT_PARTIAL]})
 
     # ---------------------------------------------------------------- load / uninstall
     dummies = ["bl", "bl.tx", "bl.ty", "bl.tz", "bl.tid", "bl.hit", "bl.dim", "bl.ignore",
-               "bl.sx", "bl.sy", "bl.sz", "bl.sid", "bl.shit"]
+               "bl.sx", "bl.sy", "bl.sz", "bl.sid", "bl.shit",
+               "bl.pn", *[f"bl.p{k}{c}" for k in range(1, SLOTS + 1) for c in ("x", "y", "z", "id")]]
     fn("load", [
         "# BlockLog: set up scoreboards and the block name table",
         *[f"scoreboard objectives add {o} dummy" for o in dummies],
@@ -136,7 +158,8 @@ def main():
                    "scoreboard players set #schema bl 2"])
     fn("discard", ["# ignored player: throw away mining statistics so nothing is logged later",
                    *[f"scoreboard players set @s bl.m.{b} 0" for b in mined],
-                   "scoreboard players set @s bl.hit 0"])
+                   "scoreboard players set @s bl.hit 0",
+                   "scoreboard players set @s bl.pn 0"])
     fn("uninstall", [
         "# Removes all BlockLog scoreboards and storage. Then disable the pack with /datapack disable",
         *[f"scoreboard objectives remove {o}" for o in dummies],
@@ -158,6 +181,7 @@ def main():
         f"execute if score #tick bl matches {SWEEP_TICKS}.. run scoreboard players set #tick bl 0",
         "scoreboard players set #fluid bl 0",
         "scoreboard players set @a[gamemode=spectator] bl.hit 0",
+        "scoreboard players set @a[gamemode=spectator] bl.pn 0",
         f"execute as @a[gamemode=!spectator] unless score @s bl.ignore matches 1.. at @s run function {NS}:player",
         f"execute if score #tick bl matches 0 as @a if score @s bl.ignore matches 1.. run function {NS}:discard",
     ])
@@ -168,6 +192,7 @@ def main():
         "# Did the block this player was looking at last tick disappear?",
         "scoreboard players set #vanished bl 0",
         f"execute if score @s bl.hit matches 1 if score @s bl.dim = #dim bl run function {NS}:break/check_vanished",
+        f"execute if score #vanished bl matches 0 if score @s bl.pn matches 1.. if score @s bl.dim = #dim bl run function {NS}:break/check_partials",
         f"execute if score #vanished bl matches 0 if score @s bl.shit matches 1 if score @s bl.dim = #dim bl run function {NS}:break/check_vanished_skip",
         "# Survival/adventure: mining statistics are authoritative (checked when the target vanished, plus a periodic sweep)",
         f"execute if entity @s[gamemode=!creative] if score #vanished bl matches 1 run function {NS}:break/scan",
@@ -175,7 +200,13 @@ def main():
         "# Creative: no mining statistics exist, so a vanished target counts as broken",
         f"execute if entity @s[gamemode=creative] if score #vanished bl matches 1 run function {NS}:break/creative",
         "# Remember what the player is looking at now",
+        "scoreboard players set #through bl 1",
+        "scoreboard players set #n bl 0",
         f"function {NS}:ray/start",
+        "scoreboard players set #through bl 0",
+        "scoreboard players operation @s bl.pn = #n bl",
+        "scoreboard players operation @s bl.dim = #dim bl",
+        "execute if score #n bl matches 1.. run kill @e[type=minecraft:marker,tag=bl.cell]",
         "tag @s remove bl.self",
     ])
     fn("util/dim", [
@@ -197,6 +228,7 @@ def main():
     fn("ray/step", [
         f"execute if score #fluid bl matches 0 if block ~ ~ ~ #{NS}:thin_floor if function {NS}:ray/above_thin run return run function {NS}:ray/skip",
         f"execute if score #fluid bl matches 0 if block ~ ~ ~ #{NS}:center unless function {NS}:ray/in_center run return run function {NS}:ray/skip",
+        f"execute if score #through bl matches 1 if block ~ ~ ~ #{NS}:partial run return run function {NS}:ray/partial",
         f"execute if score #fluid bl matches 0 unless block ~ ~ ~ #{NS}:ray_pass run return run function {NS}:ray/hit",
         f"execute if score #fluid bl matches 1 unless block ~ ~ ~ #{NS}:ray_pass_fluid run return run function {NS}:ray/hit",
         f"function {NS}:ray/next",
@@ -226,11 +258,77 @@ def main():
         f"execute align xyz summon minecraft:marker run function {NS}:ray/mark_skip",
         f"function {NS}:ray/next",
     ])
+    fn("ray/partial", [
+        "# a door, fence...: remember it once (a marker shows the cell is done) and look on behind it",
+        "scoreboard players set #seen bl 0",
+        "execute align xyz if entity @e[type=minecraft:marker,tag=bl.cell,distance=..0.1] run scoreboard players set #seen bl 1",
+        f"execute if score #seen bl matches 1 run return run function {NS}:ray/next",
+        f"execute if score #n bl matches {SLOTS}.. run return run function {NS}:ray/hit",
+        "scoreboard players add #n bl 1",
+        f"execute store result score #here bl run function {NS}:id/n0",
+        f"execute align xyz summon minecraft:marker run function {NS}:ray/mark_partial",
+        f"function {NS}:ray/next",
+    ])
+    fn("ray/mark_partial", [
+        "tag @s add bl.cell",
+        *[f"execute if score #n bl matches {k} run function {NS}:ray/mark_partial{k}" for k in range(1, SLOTS + 1)],
+    ])
+    for k in range(1, SLOTS + 1):
+        fn(f"ray/mark_partial{k}", [
+            *[f"execute store result score @a[tag=bl.self,limit=1] bl.p{k}{c} run data get entity @s Pos[{i}]"
+              for i, c in enumerate("xyz")],
+            f"scoreboard players operation @a[tag=bl.self,limit=1] bl.p{k}id = #here bl",
+        ])
     fn("ray/mark_skip", [
         "execute store result score @a[tag=bl.self,limit=1] bl.sx run data get entity @s Pos[0]",
         "execute store result score @a[tag=bl.self,limit=1] bl.sy run data get entity @s Pos[1]",
         "execute store result score @a[tag=bl.self,limit=1] bl.sz run data get entity @s Pos[2]",
         "kill @s",
+    ])
+    fn("ray/find_start", [
+        "# as/at the player (tagged bl.self); finds the first block along the view whose id is #want.",
+        "# Other blocks are ignored: a door or fence fills only part of its cell, so the view can pass it.",
+        "scoreboard players set @s bl.hit 0",
+        "scoreboard players set @s bl.shit 0",
+        "scoreboard players set #steps bl 0",
+        f"function {NS}:util/dim",
+        f"execute anchored eyes positioned ^ ^ ^ anchored feet run function {NS}:ray/find_step",
+    ])
+    fn("ray/find_step", [
+        f"execute if block ~ ~ ~ #{NS}:ray_pass run return run function {NS}:ray/find_next",
+        f"execute store result score #here bl run function {NS}:id/n0",
+        f"execute unless score #here bl = #want bl run return run function {NS}:ray/find_next",
+        f"execute if block ~ ~ ~ #{NS}:thin_floor if function {NS}:ray/above_thin run return run function {NS}:ray/find_skip",
+        f"execute if block ~ ~ ~ #{NS}:center unless function {NS}:ray/in_center run return run function {NS}:ray/find_skip",
+        f"function {NS}:ray/hit",
+    ])
+    fn("ray/find_next", [
+        "scoreboard players add #steps bl 1",
+        f"execute if score #steps bl matches ..{RAY_STEPS} positioned ^ ^ ^0.1 run function {NS}:ray/find_step",
+    ])
+    fn("ray/find_skip", [
+        "scoreboard players set @s bl.shit 1",
+        "scoreboard players operation @s bl.sid = #want bl",
+        f"execute align xyz summon minecraft:marker run function {NS}:ray/mark_skip",
+        f"function {NS}:ray/find_next",
+    ])
+    fn("ray/find_beside", [
+        "# The view never crossed the placed block (e.g. a door clicked at an angle): look around the block in view",
+        f"function {NS}:ray/start",
+        "execute if score @s bl.hit matches 0 run return 0",
+        "scoreboard players set @s bl.hit 0",
+        "execute store result storage blocklog:tmp pos.x int 1 run scoreboard players get @s bl.tx",
+        "execute store result storage blocklog:tmp pos.y int 1 run scoreboard players get @s bl.ty",
+        "execute store result storage blocklog:tmp pos.z int 1 run scoreboard players get @s bl.tz",
+        f"function {NS}:ray/beside with storage blocklog:tmp pos",
+    ])
+    fn("ray/beside", [
+        f"$execute positioned $(x) $(y) $(z) positioned {d} if function {NS}:ray/is_wanted run return run function {NS}:ray/hit"
+        for d in ("~ ~1 ~", "~1 ~ ~", "~-1 ~ ~", "~ ~ ~1", "~ ~ ~-1", "~ ~-1 ~")])
+    fn("ray/is_wanted", [
+        f"execute store result score #here bl run function {NS}:id/n0",
+        "execute if score #here bl = #want bl run return 1",
+        "return 0",
     ])
     fn("ray/use_skip", [
         "scoreboard players operation @s bl.tx = @s bl.sx",
@@ -290,6 +388,17 @@ def main():
         f"function {NS}:break/vanished_at with storage blocklog:tmp pos",
         f"execute if score #vanished bl matches 1 run function {NS}:ray/use_skip",
     ])
+    fn("break/check_partials", [
+        f"execute if score #vanished bl matches 0 if score @s bl.pn matches {k}.. run function {NS}:break/check_partial{k}"
+        for k in range(1, SLOTS + 1)])
+    for k in range(1, SLOTS + 1):
+        fn(f"break/check_partial{k}", [
+            *[f"execute store result storage blocklog:tmp pos.{c} int 1 run scoreboard players get @s bl.p{k}{c}" for c in "xyz"],
+            f"function {NS}:break/vanished_at with storage blocklog:tmp pos",
+            "execute if score #vanished bl matches 0 run return 0",
+            *[f"scoreboard players operation @s bl.t{c} = @s bl.p{k}{c}" for c in ("x", "y", "z", "id")],
+            "scoreboard players set @s bl.hit 1",
+        ])
     fn("break/vanished_at", [
         f"$execute positioned $(x) $(y) $(z) if block ~ ~ ~ #{NS}:ray_pass run scoreboard players set #vanished bl 1",
     ])
@@ -313,9 +422,16 @@ def main():
     ])
 
     # ---------------------------------------------------------------- placing
+    id_bits = (len(blocks) - 1).bit_length()
+
     def place(name, fluid, init):
         fn(f"place/{name}", [
             "# advancement reward, runs as the player in the same tick the block was placed",
+            *([] if fluid else [
+                "# the advancement's criteria spell out the placed block's id in binary (read before revoking)",
+                "scoreboard players set #want bl 0",
+                *[f"execute if entity @s[advancements={{{NS}:place_block={{b{n}_1=true}}}}] run scoreboard players add #want bl {1 << n}"
+                  for n in range(id_bits)]]),
             f"advancement revoke @s only {NS}:place_{name}",
             "execute if score @s bl.ignore matches 1.. run return 0",
             "tag @a remove bl.self",
@@ -325,11 +441,14 @@ def main():
             "scoreboard players operation #py bl = @s bl.ty",
             "scoreboard players operation #pz bl = @s bl.tz",
             f"scoreboard players set #fluid bl {fluid}",
-            f"execute at @s run function {NS}:ray/start",
+            *([f"execute at @s run function {NS}:ray/start"] if fluid else [
+                f"execute at @s run function {NS}:ray/find_start",
+                f"execute if score @s bl.hit matches 0 if score @s bl.shit matches 1 run function {NS}:ray/use_skip",
+                f"execute if score @s bl.hit matches 0 at @s run function {NS}:ray/find_beside"]),
             f"execute if score @s bl.shit matches 1 if score #ph bl matches 1 if score @s bl.tx = #px bl if score @s bl.ty = #py bl if score @s bl.tz = #pz bl run function {NS}:ray/use_skip",
             "scoreboard players set #fluid bl 0",
             f"data modify storage blocklog:log args set value {init}",
-            *([] if fluid else ["execute if score @s bl.hit matches 1 store result storage blocklog:log args.id int 1 run scoreboard players get @s bl.tid"]),
+            *([] if fluid else ["execute store result storage blocklog:log args.id int 1 run scoreboard players get #want bl"]),
             f"execute if score @s bl.hit matches 1 run function {NS}:log/at_target",
             f"execute if score @s bl.hit matches 0 run function {NS}:log/at_player",
             f"function {NS}:log/emit",
@@ -342,19 +461,29 @@ def main():
     place("water", 1, '{action:"placed",block:"minecraft:water",id:-1,extra:" (bucket)",note:""}')
     place("lava", 1, '{action:"placed",block:"minecraft:lava",id:-1,extra:" (bucket)",note:""}')
 
-    def adv(name, condition):
+    def adv(name, conditions, requirements=None):
         js(f"data/{NS}/advancement/place_{name}.json", {
-            "criteria": {"placed": {"trigger": "minecraft:placed_block",
-                                    "conditions": {"location": condition}}},
+            "criteria": {c: {"trigger": "minecraft:placed_block", "conditions": {"location": cond}}
+                         for c, cond in conditions.items()},
+            **({"requirements": requirements} if requirements else {}),
             "rewards": {"function": f"{NS}:place/{name}"}})
 
     water_tool = {"type": "minecraft:match_tool", "predicate": {"items": [mc(i) for i in water_buckets]}}
     lava_tool = {"type": "minecraft:match_tool", "predicate": {"items": "minecraft:lava_bucket"}}
-    adv("water", water_tool)
-    adv("lava", lava_tool)
-    adv("block", {"type": "minecraft:all_of", "terms": [
-        {"type": "minecraft:inverted", "term": water_tool},
-        {"type": "minecraft:inverted", "term": lava_tool}]})
+    adv("water", {"placed": water_tool})
+    adv("lava", {"placed": lava_tool})
+    # Looking for the placed block along the view is not reliable, so the game itself reports which block it is:
+    # for each bit n of the block's id, exactly one of b<n>_0 and b<n>_1 is met. The advancement completes
+    # (and runs its function) when every bit is known.
+    bits = {}
+    for n in range(id_bits):
+        js(f"data/{NS}/tags/block/id_bit/{n}.json", {"values": [mc(b) for b in blocks if idx[b] >> n & 1]})
+        is_set = {"type": "minecraft:location_check", "predicate": {"block": {"blocks": f"#{NS}:id_bit/{n}"}}}
+        for value, term in ((0, {"type": "minecraft:inverted", "term": is_set}), (1, is_set)):
+            bits[f"b{n}_{value}"] = {"type": "minecraft:all_of", "terms": [
+                {"type": "minecraft:inverted", "term": water_tool},
+                {"type": "minecraft:inverted", "term": lava_tool}, term]}
+    adv("block", bits, [[f"b{n}_0", f"b{n}_1"] for n in range(id_bits)])
 
     # ---------------------------------------------------------------- logging
     fn("log/count", [

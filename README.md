@@ -53,9 +53,10 @@ but every player sees them. The other way is vanilla's `Named entity … died` l
 only. BlockLog uses the second one: for each event it summons a silent bat 400 blocks below the world,
 names it with the log text, and kills it straight away. Players never see or hear it.
 
-**Placing.** A hidden `placed_block` advancement fires in the same tick a block is placed. A ray cast from the
-player's eyes finds the new block, and a binary search over generated block tags (about 11 checks) gives
-its exact ID. Thin blocks (carpets, petals, rails…) and narrow centred blocks (flowers, saplings,
+**Placing.** A hidden `placed_block` advancement fires in the same tick a block is placed. Its criteria report the
+placed block's exact ID, one binary digit each, so the name never depends on where the player looks. A ray cast
+from the player's eyes then finds the position: the first block with that ID, ignoring others such as an open
+door the player stands in. Thin blocks (carpets, petals, rails…) and narrow centred blocks (flowers, saplings,
 torches) are handled by their shape, so you can look past them and still place onto the block behind.
 
 **Breaking in survival and adventure.** Breaks come from Minecraft's own `minecraft.mined` statistics, one
@@ -64,10 +65,16 @@ objective per block, so the counts are exact. The position is the block the play
 **Breaking in creative.** Creative mode keeps no mining statistics, so a break is detected when the block the
 player was looking at disappears.
 
+**Looking past doors and fences.** Blocks that fill only part of their cell (doors, fences, panes, slabs…) don't
+stop the search for the looked-at block. Up to four of them along the view are remembered together with the block
+behind, and the one that disappears is the one that was broken.
+
 ## Limitations
 
 - **Creative breaks are a best guess.** A piston, an explosion or another player removing the block a
   creative player is looking at can produce an extra "broke" line.
+- **Survival breaks without the right tool are not logged** when the block needs one, e.g. stone mined by hand:
+  Minecraft does not count those in its mining statistics.
 - **The log lines are wordy.** The `Named entity Bat[…] died:` wrapper is the cost of keeping the
   messages out of chat.
 - **Version-specific.** The block list and JSON formats are tied to one Minecraft version. Rebuild for a new
