@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:polished_tuff_slab run return 828
-execute if block ~ ~ ~ minecraft:polished_tuff_stairs run return 829
-execute if block ~ ~ ~ minecraft:polished_tuff_wall run return 830
-execute if block ~ ~ ~ minecraft:poplar_button run return 831
-execute if block ~ ~ ~ minecraft:poplar_door run return 832
+execute if block ~ ~ ~ minecraft:polished_sulfur run return 844
+execute if block ~ ~ ~ minecraft:polished_sulfur_slab run return 845
+execute if block ~ ~ ~ minecraft:polished_sulfur_stairs run return 846
+execute if block ~ ~ ~ minecraft:polished_sulfur_wall run return 847
+execute if block ~ ~ ~ minecraft:polished_tuff run return 848
 return -1

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:oak_slab run return 693
-execute if block ~ ~ ~ minecraft:oak_stairs run return 694
-execute if block ~ ~ ~ minecraft:oak_trapdoor run return 695
-execute if block ~ ~ ~ minecraft:oak_wall_hanging_sign run return 696
-execute if block ~ ~ ~ minecraft:oak_wall_sign run return 697
+execute if block ~ ~ ~ minecraft:oak_wall_sign run return 706
+execute if block ~ ~ ~ minecraft:oak_wood run return 707
+execute if block ~ ~ ~ minecraft:observer run return 708
+execute if block ~ ~ ~ minecraft:obsidian run return 709
+execute if block ~ ~ ~ minecraft:ochre_froglight run return 710
 return -1

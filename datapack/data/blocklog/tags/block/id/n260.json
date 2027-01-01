@@ -1,8 +1,5 @@
 {
   "values": [
-    "minecraft:mangrove_wall_sign",
-    "minecraft:mangrove_wood",
-    "minecraft:medium_amethyst_bud",
     "minecraft:melon",
     "minecraft:melon_stem",
     "minecraft:moss_block",
@@ -39,6 +36,10 @@
     "minecraft:netherrack",
     "minecraft:note_block",
     "minecraft:oak_button",
-    "minecraft:oak_door"
+    "minecraft:oak_door",
+    "minecraft:oak_fence",
+    "minecraft:oak_fence_gate",
+    "minecraft:oak_hanging_sign",
+    "minecraft:oak_leaves"
   ]
 }

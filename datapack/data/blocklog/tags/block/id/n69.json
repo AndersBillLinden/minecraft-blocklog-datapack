@@ -1,13 +1,15 @@
 {
   "values": [
-    "minecraft:bubble_coral_fan",
-    "minecraft:bubble_coral_wall_fan",
     "minecraft:budding_amethyst",
     "minecraft:bush",
     "minecraft:cactus",
     "minecraft:cactus_flower",
     "minecraft:cake",
     "minecraft:calcite",
+    "minecraft:calcite_pillar",
+    "minecraft:calcite_slab",
+    "minecraft:calcite_stairs",
+    "minecraft:calcite_wall",
     "minecraft:calibrated_sculk_sensor",
     "minecraft:campfire",
     "minecraft:candle",
@@ -17,8 +19,6 @@
     "minecraft:carved_pumpkin",
     "minecraft:cauldron",
     "minecraft:cave_air",
-    "minecraft:cave_vines",
-    "minecraft:cave_vines_plant",
-    "minecraft:chain_command_block"
+    "minecraft:cave_vines"
   ]
 }

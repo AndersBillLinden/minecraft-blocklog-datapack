@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:cave_vines_plant",
+    "minecraft:chain_command_block",
     "minecraft:cherry_button",
     "minecraft:cherry_door",
     "minecraft:cherry_fence",
@@ -7,8 +9,6 @@
     "minecraft:cherry_hanging_sign",
     "minecraft:cherry_leaves",
     "minecraft:cherry_log",
-    "minecraft:cherry_planks",
-    "minecraft:cherry_pressure_plate",
-    "minecraft:cherry_sapling"
+    "minecraft:cherry_planks"
   ]
 }

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:pink_shulker_box run return 778
-execute if block ~ ~ ~ minecraft:pink_stained_glass run return 779
-execute if block ~ ~ ~ minecraft:pink_stained_glass_pane run return 780
-execute if block ~ ~ ~ minecraft:pink_terracotta run return 781
-execute if block ~ ~ ~ minecraft:pink_tulip run return 782
+execute if block ~ ~ ~ minecraft:pink_stained_glass_pane run return 793
+execute if block ~ ~ ~ minecraft:pink_terracotta run return 794
+execute if block ~ ~ ~ minecraft:pink_tulip run return 795
+execute if block ~ ~ ~ minecraft:pink_wall_banner run return 796
+execute if block ~ ~ ~ minecraft:pink_wool run return 797
 return -1

@@ -137,6 +137,7 @@
     "minecraft:brick_stairs",
     "minecraft:brick_wall",
     "minecraft:bricks",
+    "minecraft:brittle_ice",
     "minecraft:brown_banner",
     "minecraft:brown_bed",
     "minecraft:brown_candle",
@@ -168,6 +169,10 @@
     "minecraft:cactus_flower",
     "minecraft:cake",
     "minecraft:calcite",
+    "minecraft:calcite_pillar",
+    "minecraft:calcite_slab",
+    "minecraft:calcite_stairs",
+    "minecraft:calcite_wall",
     "minecraft:calibrated_sculk_sensor",
     "minecraft:campfire",
     "minecraft:candle",
@@ -205,11 +210,13 @@
     "minecraft:chiseled_copper",
     "minecraft:chiseled_deepslate",
     "minecraft:chiseled_nether_bricks",
+    "minecraft:chiseled_packed_ice",
     "minecraft:chiseled_polished_blackstone",
     "minecraft:chiseled_quartz_block",
     "minecraft:chiseled_red_sandstone",
     "minecraft:chiseled_resin_bricks",
     "minecraft:chiseled_sandstone",
+    "minecraft:chiseled_soulshale",
     "minecraft:chiseled_stone_bricks",
     "minecraft:chiseled_sulfur",
     "minecraft:chiseled_tuff",
@@ -319,7 +326,6 @@
     "minecraft:dark_oak_fence",
     "minecraft:dark_oak_fence_gate",
     "minecraft:dark_oak_hanging_sign",
-    "minecraft:dark_oak_leaves",
-    "minecraft:dark_oak_log"
+    "minecraft:dark_oak_leaves"
   ]
 }

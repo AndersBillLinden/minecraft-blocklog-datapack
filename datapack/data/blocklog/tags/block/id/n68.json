@@ -1,13 +1,15 @@
 {
   "values": [
-    "minecraft:bubble_coral_fan",
-    "minecraft:bubble_coral_wall_fan",
     "minecraft:budding_amethyst",
     "minecraft:bush",
     "minecraft:cactus",
     "minecraft:cactus_flower",
     "minecraft:cake",
     "minecraft:calcite",
+    "minecraft:calcite_pillar",
+    "minecraft:calcite_slab",
+    "minecraft:calcite_stairs",
+    "minecraft:calcite_wall",
     "minecraft:calibrated_sculk_sensor",
     "minecraft:campfire",
     "minecraft:candle",
@@ -38,7 +40,6 @@
     "minecraft:cherry_wall_hanging_sign",
     "minecraft:cherry_wall_sign",
     "minecraft:cherry_wood",
-    "minecraft:chest",
-    "minecraft:chipped_anvil"
+    "minecraft:chest"
   ]
 }

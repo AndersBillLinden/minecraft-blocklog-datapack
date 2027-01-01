@@ -1,6 +1,5 @@
 {
   "values": [
-    "minecraft:end_stone_brick_stairs",
     "minecraft:end_stone_brick_wall",
     "minecraft:end_stone_bricks",
     "minecraft:ender_chest",
@@ -19,6 +18,7 @@
     "minecraft:exposed_cut_copper_slab",
     "minecraft:exposed_cut_copper_stairs",
     "minecraft:exposed_lightning_rod",
-    "minecraft:farmland"
+    "minecraft:farmland",
+    "minecraft:fern"
   ]
 }

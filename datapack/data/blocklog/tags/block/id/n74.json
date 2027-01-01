@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:calibrated_sculk_sensor",
+    "minecraft:campfire",
     "minecraft:candle",
     "minecraft:candle_cake",
-    "minecraft:carrots",
-    "minecraft:cartography_table",
-    "minecraft:carved_pumpkin"
+    "minecraft:carrots"
   ]
 }

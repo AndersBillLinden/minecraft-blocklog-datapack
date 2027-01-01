@@ -1,5 +1,6 @@
 {
   "values": [
+    "minecraft:waxed_oxidized_cut_copper",
     "minecraft:waxed_oxidized_cut_copper_slab",
     "minecraft:waxed_oxidized_cut_copper_stairs",
     "minecraft:waxed_oxidized_lightning_rod",
@@ -18,7 +19,6 @@
     "minecraft:waxed_weathered_cut_copper_slab",
     "minecraft:waxed_weathered_cut_copper_stairs",
     "minecraft:waxed_weathered_lightning_rod",
-    "minecraft:weathered_chiseled_copper",
-    "minecraft:weathered_copper"
+    "minecraft:weathered_chiseled_copper"
   ]
 }

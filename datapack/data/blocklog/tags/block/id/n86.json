@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:chipped_anvil",
     "minecraft:chiseled_bookshelf",
     "minecraft:chiseled_cinnabar",
     "minecraft:chiseled_copper",
-    "minecraft:chiseled_deepslate",
-    "minecraft:chiseled_nether_bricks"
+    "minecraft:chiseled_deepslate"
   ]
 }

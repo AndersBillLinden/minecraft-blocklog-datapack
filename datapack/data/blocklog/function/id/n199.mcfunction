@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:hay_block run return 487
-execute if block ~ ~ ~ minecraft:heavy_core run return 488
-execute if block ~ ~ ~ minecraft:heavy_weighted_pressure_plate run return 489
-execute if block ~ ~ ~ minecraft:honey_block run return 490
-execute if block ~ ~ ~ minecraft:honeycomb_block run return 491
+execute if block ~ ~ ~ minecraft:heavy_weighted_pressure_plate run return 496
+execute if block ~ ~ ~ minecraft:honey_block run return 497
+execute if block ~ ~ ~ minecraft:honeycomb_block run return 498
+execute if block ~ ~ ~ minecraft:hopper run return 499
+execute if block ~ ~ ~ minecraft:horn_coral run return 500
 return -1

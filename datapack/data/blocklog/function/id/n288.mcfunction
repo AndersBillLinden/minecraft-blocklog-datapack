@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:orange_poplar_leaves run return 713
-execute if block ~ ~ ~ minecraft:orange_shulker_box run return 714
-execute if block ~ ~ ~ minecraft:orange_stained_glass run return 715
-execute if block ~ ~ ~ minecraft:orange_stained_glass_pane run return 716
-execute if block ~ ~ ~ minecraft:orange_terracotta run return 717
+execute if block ~ ~ ~ minecraft:orange_terracotta run return 726
+execute if block ~ ~ ~ minecraft:orange_tulip run return 727
+execute if block ~ ~ ~ minecraft:orange_wall_banner run return 728
+execute if block ~ ~ ~ minecraft:orange_wool run return 729
+execute if block ~ ~ ~ minecraft:orange_wool_slab run return 730
 return -1

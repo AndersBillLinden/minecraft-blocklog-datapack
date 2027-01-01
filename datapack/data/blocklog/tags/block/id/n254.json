@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:mangrove_log",
-    "minecraft:mangrove_planks",
-    "minecraft:mangrove_pressure_plate",
     "minecraft:mangrove_propagule",
-    "minecraft:mangrove_roots"
+    "minecraft:mangrove_roots",
+    "minecraft:mangrove_shelf",
+    "minecraft:mangrove_sign",
+    "minecraft:mangrove_slab"
   ]
 }

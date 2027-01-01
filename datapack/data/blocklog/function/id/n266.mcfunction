@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:mossy_cobblestone_wall run return 653
-execute if block ~ ~ ~ minecraft:mossy_stone_brick_slab run return 654
-execute if block ~ ~ ~ minecraft:mossy_stone_brick_stairs run return 655
-execute if block ~ ~ ~ minecraft:mossy_stone_brick_wall run return 656
-execute if block ~ ~ ~ minecraft:mossy_stone_bricks run return 657
+execute if block ~ ~ ~ minecraft:mossy_stone_brick_wall run return 665
+execute if block ~ ~ ~ minecraft:mossy_stone_bricks run return 666
+execute if block ~ ~ ~ minecraft:moving_piston run return 667
+execute if block ~ ~ ~ minecraft:mud run return 668
+execute if block ~ ~ ~ minecraft:mud_brick_slab run return 669
 return -1

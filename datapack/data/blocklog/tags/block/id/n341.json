@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:poplar_stairs",
-    "minecraft:poplar_trapdoor",
-    "minecraft:poplar_wall_hanging_sign",
-    "minecraft:poplar_wall_sign",
-    "minecraft:poplar_wood"
+    "minecraft:poplar_sapling",
+    "minecraft:poplar_shelf",
+    "minecraft:poplar_sign",
+    "minecraft:poplar_slab",
+    "minecraft:poplar_stairs"
   ]
 }

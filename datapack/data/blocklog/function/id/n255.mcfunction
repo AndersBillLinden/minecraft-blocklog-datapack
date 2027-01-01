@@ -1,7 +1,7 @@
-execute if block ~ ~ ~ minecraft:mangrove_shelf run return 637
-execute if block ~ ~ ~ minecraft:mangrove_sign run return 638
-execute if block ~ ~ ~ minecraft:mangrove_slab run return 639
-execute if block ~ ~ ~ minecraft:mangrove_stairs run return 640
-execute if block ~ ~ ~ minecraft:mangrove_trapdoor run return 641
-execute if block ~ ~ ~ minecraft:mangrove_wall_hanging_sign run return 642
+execute if block ~ ~ ~ minecraft:mangrove_stairs run return 649
+execute if block ~ ~ ~ minecraft:mangrove_trapdoor run return 650
+execute if block ~ ~ ~ minecraft:mangrove_wall_hanging_sign run return 651
+execute if block ~ ~ ~ minecraft:mangrove_wall_sign run return 652
+execute if block ~ ~ ~ minecraft:mangrove_wood run return 653
+execute if block ~ ~ ~ minecraft:medium_amethyst_bud run return 654
 return -1

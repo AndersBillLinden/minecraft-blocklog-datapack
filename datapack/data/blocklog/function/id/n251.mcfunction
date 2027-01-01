@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:magenta_wool run return 622
-execute if block ~ ~ ~ minecraft:magenta_wool_slab run return 623
-execute if block ~ ~ ~ minecraft:magenta_wool_stairs run return 624
-execute if block ~ ~ ~ minecraft:magma_block run return 625
-execute if block ~ ~ ~ minecraft:mangrove_button run return 626
+execute if block ~ ~ ~ minecraft:magma_block run return 634
+execute if block ~ ~ ~ minecraft:mangrove_button run return 635
+execute if block ~ ~ ~ minecraft:mangrove_door run return 636
+execute if block ~ ~ ~ minecraft:mangrove_fence run return 637
+execute if block ~ ~ ~ minecraft:mangrove_fence_gate run return 638
 return -1

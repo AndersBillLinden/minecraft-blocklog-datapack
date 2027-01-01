@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:cocoa",
+    "minecraft:command_block",
     "minecraft:comparator",
     "minecraft:composter",
     "minecraft:conduit",
@@ -7,8 +9,6 @@
     "minecraft:copper_block",
     "minecraft:copper_bulb",
     "minecraft:copper_chain",
-    "minecraft:copper_chest",
-    "minecraft:copper_door",
-    "minecraft:copper_golem_statue"
+    "minecraft:copper_chest"
   ]
 }

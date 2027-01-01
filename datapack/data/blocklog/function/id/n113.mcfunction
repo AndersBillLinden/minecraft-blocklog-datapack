@@ -1,6 +1,7 @@
-execute if block ~ ~ ~ minecraft:crimson_planks run return 275
-execute if block ~ ~ ~ minecraft:crimson_pressure_plate run return 276
-execute if block ~ ~ ~ minecraft:crimson_roots run return 277
-execute if block ~ ~ ~ minecraft:crimson_shelf run return 278
-execute if block ~ ~ ~ minecraft:crimson_sign run return 279
+execute if block ~ ~ ~ minecraft:crimson_hyphae run return 280
+execute if block ~ ~ ~ minecraft:crimson_nylium run return 281
+execute if block ~ ~ ~ minecraft:crimson_planks run return 282
+execute if block ~ ~ ~ minecraft:crimson_pressure_plate run return 283
+execute if block ~ ~ ~ minecraft:crimson_roots run return 284
+execute if block ~ ~ ~ minecraft:crimson_shelf run return 285
 return -1

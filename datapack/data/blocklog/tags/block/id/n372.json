@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:purpur_pillar",
+    "minecraft:purpur_slab",
     "minecraft:purpur_stairs",
     "minecraft:quartz_block",
-    "minecraft:quartz_bricks",
-    "minecraft:quartz_pillar",
-    "minecraft:quartz_slab"
+    "minecraft:quartz_bricks"
   ]
 }

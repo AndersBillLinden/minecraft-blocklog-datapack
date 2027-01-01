@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:sculk_shrieker",
+    "minecraft:sculk_vein",
     "minecraft:sea_lantern",
     "minecraft:sea_pickle",
-    "minecraft:seagrass",
-    "minecraft:shelf_mushroom",
-    "minecraft:short_dry_grass"
+    "minecraft:seagrass"
   ]
 }

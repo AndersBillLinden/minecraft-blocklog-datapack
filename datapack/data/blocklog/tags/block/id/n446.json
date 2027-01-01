@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:test_instance_block",
+    "minecraft:tinted_glass",
+    "minecraft:tnt",
     "minecraft:torch",
-    "minecraft:torchflower",
-    "minecraft:torchflower_crop",
-    "minecraft:trapped_chest",
-    "minecraft:trial_spawner"
+    "minecraft:torchflower"
   ]
 }

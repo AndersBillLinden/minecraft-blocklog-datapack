@@ -1,11 +1,16 @@
 {
   "values": [
-    "minecraft:polished_blackstone_bricks",
-    "minecraft:polished_blackstone_button",
-    "minecraft:polished_blackstone_pressure_plate",
     "minecraft:polished_blackstone_slab",
     "minecraft:polished_blackstone_stairs",
     "minecraft:polished_blackstone_wall",
+    "minecraft:polished_calcite",
+    "minecraft:polished_calcite_brick_slab",
+    "minecraft:polished_calcite_brick_stairs",
+    "minecraft:polished_calcite_brick_wall",
+    "minecraft:polished_calcite_bricks",
+    "minecraft:polished_calcite_slab",
+    "minecraft:polished_calcite_stairs",
+    "minecraft:polished_calcite_wall",
     "minecraft:polished_cinnabar",
     "minecraft:polished_cinnabar_slab",
     "minecraft:polished_cinnabar_stairs",
@@ -76,9 +81,6 @@
     "minecraft:potted_orange_tulip",
     "minecraft:potted_oxeye_daisy",
     "minecraft:potted_pale_oak_sapling",
-    "minecraft:potted_pink_tulip",
-    "minecraft:potted_poplar_sapling",
-    "minecraft:potted_poppy",
-    "minecraft:potted_red_mushroom"
+    "minecraft:potted_pink_tulip"
   ]
 }

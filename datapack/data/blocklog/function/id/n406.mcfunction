@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:smooth_basalt run return 1009
-execute if block ~ ~ ~ minecraft:smooth_quartz run return 1010
-execute if block ~ ~ ~ minecraft:smooth_quartz_slab run return 1011
-execute if block ~ ~ ~ minecraft:smooth_quartz_stairs run return 1012
-execute if block ~ ~ ~ minecraft:smooth_red_sandstone run return 1013
+execute if block ~ ~ ~ minecraft:smoker run return 1029
+execute if block ~ ~ ~ minecraft:smooth_basalt run return 1030
+execute if block ~ ~ ~ minecraft:smooth_quartz run return 1031
+execute if block ~ ~ ~ minecraft:smooth_quartz_slab run return 1032
+execute if block ~ ~ ~ minecraft:smooth_quartz_stairs run return 1033
 return -1

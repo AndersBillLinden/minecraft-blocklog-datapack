@@ -1,7 +1,5 @@
 {
   "values": [
-    "minecraft:light_weighted_pressure_plate",
-    "minecraft:lightning_rod",
     "minecraft:lilac",
     "minecraft:lily_of_the_valley",
     "minecraft:lily_pad",
@@ -9,6 +7,8 @@
     "minecraft:lime_bed",
     "minecraft:lime_candle",
     "minecraft:lime_candle_cake",
-    "minecraft:lime_carpet"
+    "minecraft:lime_carpet",
+    "minecraft:lime_concrete",
+    "minecraft:lime_concrete_powder"
   ]
 }

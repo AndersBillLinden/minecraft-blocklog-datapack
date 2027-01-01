@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:polished_deepslate run return 813
-execute if block ~ ~ ~ minecraft:polished_deepslate_slab run return 814
-execute if block ~ ~ ~ minecraft:polished_deepslate_stairs run return 815
-execute if block ~ ~ ~ minecraft:polished_deepslate_wall run return 816
-execute if block ~ ~ ~ minecraft:polished_diorite run return 817
+execute if block ~ ~ ~ minecraft:polished_calcite_wall run return 829
+execute if block ~ ~ ~ minecraft:polished_cinnabar run return 830
+execute if block ~ ~ ~ minecraft:polished_cinnabar_slab run return 831
+execute if block ~ ~ ~ minecraft:polished_cinnabar_stairs run return 832
+execute if block ~ ~ ~ minecraft:polished_cinnabar_wall run return 833
 return -1

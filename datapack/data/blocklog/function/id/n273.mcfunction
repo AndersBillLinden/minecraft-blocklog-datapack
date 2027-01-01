@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:nether_portal run return 673
-execute if block ~ ~ ~ minecraft:nether_quartz_ore run return 674
-execute if block ~ ~ ~ minecraft:nether_sprouts run return 675
-execute if block ~ ~ ~ minecraft:nether_wart run return 676
-execute if block ~ ~ ~ minecraft:nether_wart_block run return 677
+execute if block ~ ~ ~ minecraft:nether_wart run return 685
+execute if block ~ ~ ~ minecraft:nether_wart_block run return 686
+execute if block ~ ~ ~ minecraft:netherite_block run return 687
+execute if block ~ ~ ~ minecraft:netherrack run return 688
+execute if block ~ ~ ~ minecraft:note_block run return 689
 return -1

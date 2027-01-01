@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:red_wool",
+    "minecraft:red_wool_slab",
     "minecraft:red_wool_stairs",
     "minecraft:redstone_block",
     "minecraft:redstone_lamp",
@@ -38,7 +40,6 @@
     "minecraft:short_grass",
     "minecraft:shroomlight",
     "minecraft:shulker_box",
-    "minecraft:skeleton_skull",
-    "minecraft:skeleton_wall_skull"
+    "minecraft:skeleton_skull"
   ]
 }

@@ -1,6 +1,7 @@
-execute if block ~ ~ ~ minecraft:netherite_block run return 678
-execute if block ~ ~ ~ minecraft:netherrack run return 679
-execute if block ~ ~ ~ minecraft:note_block run return 680
-execute if block ~ ~ ~ minecraft:oak_button run return 681
-execute if block ~ ~ ~ minecraft:oak_door run return 682
+execute if block ~ ~ ~ minecraft:oak_button run return 690
+execute if block ~ ~ ~ minecraft:oak_door run return 691
+execute if block ~ ~ ~ minecraft:oak_fence run return 692
+execute if block ~ ~ ~ minecraft:oak_fence_gate run return 693
+execute if block ~ ~ ~ minecraft:oak_hanging_sign run return 694
+execute if block ~ ~ ~ minecraft:oak_leaves run return 695
 return -1

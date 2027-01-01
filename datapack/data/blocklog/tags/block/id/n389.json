@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:red_wool",
+    "minecraft:red_wool_slab",
     "minecraft:red_wool_stairs",
     "minecraft:redstone_block",
     "minecraft:redstone_lamp",
@@ -7,8 +9,6 @@
     "minecraft:redstone_torch",
     "minecraft:redstone_wall_torch",
     "minecraft:redstone_wire",
-    "minecraft:reinforced_deepslate",
-    "minecraft:repeater",
-    "minecraft:repeating_command_block"
+    "minecraft:reinforced_deepslate"
   ]
 }

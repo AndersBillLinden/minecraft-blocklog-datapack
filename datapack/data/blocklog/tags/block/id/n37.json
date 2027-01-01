@@ -1,6 +1,5 @@
 {
   "values": [
-    "minecraft:birch_wall_hanging_sign",
     "minecraft:birch_wall_sign",
     "minecraft:birch_wood",
     "minecraft:black_banner",
@@ -19,6 +18,7 @@
     "minecraft:black_terracotta",
     "minecraft:black_wall_banner",
     "minecraft:black_wool",
-    "minecraft:black_wool_slab"
+    "minecraft:black_wool_slab",
+    "minecraft:black_wool_stairs"
   ]
 }

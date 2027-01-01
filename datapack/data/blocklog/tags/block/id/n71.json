@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:bubble_coral_fan",
-    "minecraft:bubble_coral_wall_fan",
     "minecraft:budding_amethyst",
     "minecraft:bush",
-    "minecraft:cactus"
+    "minecraft:cactus",
+    "minecraft:cactus_flower",
+    "minecraft:cake"
   ]
 }

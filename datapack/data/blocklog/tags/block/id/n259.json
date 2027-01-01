@@ -1,8 +1,5 @@
 {
   "values": [
-    "minecraft:mangrove_wall_sign",
-    "minecraft:mangrove_wood",
-    "minecraft:medium_amethyst_bud",
     "minecraft:melon",
     "minecraft:melon_stem",
     "minecraft:moss_block",
@@ -79,6 +76,11 @@
     "minecraft:orange_wall_banner",
     "minecraft:orange_wool",
     "minecraft:orange_wool_slab",
-    "minecraft:orange_wool_stairs"
+    "minecraft:orange_wool_stairs",
+    "minecraft:oxeye_daisy",
+    "minecraft:oxidized_chiseled_copper",
+    "minecraft:oxidized_copper",
+    "minecraft:oxidized_copper_bars",
+    "minecraft:oxidized_copper_bulb"
   ]
 }

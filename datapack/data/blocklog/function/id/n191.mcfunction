@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:green_carpet run return 471
-execute if block ~ ~ ~ minecraft:green_concrete run return 472
-execute if block ~ ~ ~ minecraft:green_concrete_powder run return 473
-execute if block ~ ~ ~ minecraft:green_concrete_slab run return 474
-execute if block ~ ~ ~ minecraft:green_concrete_stairs run return 475
+execute if block ~ ~ ~ minecraft:green_concrete_powder run return 480
+execute if block ~ ~ ~ minecraft:green_concrete_slab run return 481
+execute if block ~ ~ ~ minecraft:green_concrete_stairs run return 482
+execute if block ~ ~ ~ minecraft:green_glazed_terracotta run return 483
+execute if block ~ ~ ~ minecraft:green_shulker_box run return 484
 return -1

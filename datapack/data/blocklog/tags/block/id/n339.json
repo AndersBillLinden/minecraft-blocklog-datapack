@@ -1,5 +1,9 @@
 {
   "values": [
+    "minecraft:poplar_sapling",
+    "minecraft:poplar_shelf",
+    "minecraft:poplar_sign",
+    "minecraft:poplar_slab",
     "minecraft:poplar_stairs",
     "minecraft:poplar_trapdoor",
     "minecraft:poplar_wall_hanging_sign",
@@ -15,10 +19,6 @@
     "minecraft:potted_bamboo",
     "minecraft:potted_birch_sapling",
     "minecraft:potted_blue_orchid",
-    "minecraft:potted_brown_mushroom",
-    "minecraft:potted_cactus",
-    "minecraft:potted_cherry_sapling",
-    "minecraft:potted_closed_eyeblossom",
-    "minecraft:potted_cornflower"
+    "minecraft:potted_brown_mushroom"
   ]
 }

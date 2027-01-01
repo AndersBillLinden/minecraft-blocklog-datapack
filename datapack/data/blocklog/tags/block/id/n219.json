@@ -1,6 +1,5 @@
 {
   "values": [
-    "minecraft:leaf_litter",
     "minecraft:lectern",
     "minecraft:lever",
     "minecraft:light",
@@ -9,6 +8,7 @@
     "minecraft:light_blue_candle",
     "minecraft:light_blue_candle_cake",
     "minecraft:light_blue_carpet",
-    "minecraft:light_blue_concrete"
+    "minecraft:light_blue_concrete",
+    "minecraft:light_blue_concrete_powder"
   ]
 }

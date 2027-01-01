@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:stone_brick_slab run return 1054
-execute if block ~ ~ ~ minecraft:stone_brick_stairs run return 1055
-execute if block ~ ~ ~ minecraft:stone_brick_wall run return 1056
-execute if block ~ ~ ~ minecraft:stone_bricks run return 1057
-execute if block ~ ~ ~ minecraft:stone_button run return 1058
+execute if block ~ ~ ~ minecraft:spruce_wall_sign run return 1075
+execute if block ~ ~ ~ minecraft:spruce_wood run return 1076
+execute if block ~ ~ ~ minecraft:sticky_piston run return 1077
+execute if block ~ ~ ~ minecraft:stone run return 1078
+execute if block ~ ~ ~ minecraft:stone_brick_slab run return 1079
 return -1

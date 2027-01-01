@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:purpur_pillar",
+    "minecraft:purpur_slab",
     "minecraft:purpur_stairs",
     "minecraft:quartz_block",
     "minecraft:quartz_bricks",
@@ -17,8 +19,6 @@
     "minecraft:red_carpet",
     "minecraft:red_concrete",
     "minecraft:red_concrete_powder",
-    "minecraft:red_concrete_slab",
-    "minecraft:red_concrete_stairs",
-    "minecraft:red_glazed_terracotta"
+    "minecraft:red_concrete_slab"
   ]
 }

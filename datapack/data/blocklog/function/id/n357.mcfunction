@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:potted_red_tulip run return 883
-execute if block ~ ~ ~ minecraft:potted_spruce_sapling run return 884
-execute if block ~ ~ ~ minecraft:potted_torchflower run return 885
-execute if block ~ ~ ~ minecraft:potted_warped_fungus run return 886
-execute if block ~ ~ ~ minecraft:potted_warped_roots run return 887
+execute if block ~ ~ ~ minecraft:potted_poplar_sapling run return 901
+execute if block ~ ~ ~ minecraft:potted_poppy run return 902
+execute if block ~ ~ ~ minecraft:potted_red_mushroom run return 903
+execute if block ~ ~ ~ minecraft:potted_red_tulip run return 904
+execute if block ~ ~ ~ minecraft:potted_spruce_sapling run return 905
 return -1

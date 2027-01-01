@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:potted_white_tulip run return 888
-execute if block ~ ~ ~ minecraft:potted_wither_rose run return 889
-execute if block ~ ~ ~ minecraft:powder_snow run return 890
-execute if block ~ ~ ~ minecraft:powder_snow_cauldron run return 891
-execute if block ~ ~ ~ minecraft:powered_rail run return 892
+execute if block ~ ~ ~ minecraft:potted_torchflower run return 906
+execute if block ~ ~ ~ minecraft:potted_warped_fungus run return 907
+execute if block ~ ~ ~ minecraft:potted_warped_roots run return 908
+execute if block ~ ~ ~ minecraft:potted_white_tulip run return 909
+execute if block ~ ~ ~ minecraft:potted_wither_rose run return 910
 return -1

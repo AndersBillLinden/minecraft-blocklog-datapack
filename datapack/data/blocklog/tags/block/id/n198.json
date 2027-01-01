@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:green_wool",
-    "minecraft:green_wool_slab",
     "minecraft:green_wool_stairs",
     "minecraft:grindstone",
-    "minecraft:hanging_roots"
+    "minecraft:hanging_roots",
+    "minecraft:hay_block",
+    "minecraft:heavy_core"
   ]
 }

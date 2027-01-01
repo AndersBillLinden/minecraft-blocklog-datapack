@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:copper_bulb run return 245
-execute if block ~ ~ ~ minecraft:copper_chain run return 246
-execute if block ~ ~ ~ minecraft:copper_chest run return 247
-execute if block ~ ~ ~ minecraft:copper_door run return 248
-execute if block ~ ~ ~ minecraft:copper_golem_statue run return 249
+execute if block ~ ~ ~ minecraft:copper_bars run return 250
+execute if block ~ ~ ~ minecraft:copper_block run return 251
+execute if block ~ ~ ~ minecraft:copper_bulb run return 252
+execute if block ~ ~ ~ minecraft:copper_chain run return 253
+execute if block ~ ~ ~ minecraft:copper_chest run return 254
 return -1

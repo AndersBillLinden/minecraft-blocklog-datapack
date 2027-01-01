@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:hopper",
-    "minecraft:horn_coral",
     "minecraft:horn_coral_block",
     "minecraft:horn_coral_fan",
-    "minecraft:horn_coral_wall_fan"
+    "minecraft:horn_coral_wall_fan",
+    "minecraft:ice",
+    "minecraft:ice_crystal"
   ]
 }

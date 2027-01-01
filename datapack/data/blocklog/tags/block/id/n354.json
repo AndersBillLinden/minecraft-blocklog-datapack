@@ -1,5 +1,8 @@
 {
   "values": [
+    "minecraft:potted_poplar_sapling",
+    "minecraft:potted_poppy",
+    "minecraft:potted_red_mushroom",
     "minecraft:potted_red_tulip",
     "minecraft:potted_spruce_sapling",
     "minecraft:potted_torchflower",
@@ -37,8 +40,6 @@
     "minecraft:purple_wool",
     "minecraft:purple_wool_slab",
     "minecraft:purple_wool_stairs",
-    "minecraft:purpur_block",
-    "minecraft:purpur_pillar",
-    "minecraft:purpur_slab"
+    "minecraft:purpur_block"
   ]
 }

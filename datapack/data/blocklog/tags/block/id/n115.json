@@ -1,5 +1,6 @@
 {
   "values": [
+    "minecraft:crimson_sign",
     "minecraft:crimson_slab",
     "minecraft:crimson_stairs",
     "minecraft:crimson_stem",
@@ -18,7 +19,6 @@
     "minecraft:cyan_bed",
     "minecraft:cyan_candle",
     "minecraft:cyan_candle_cake",
-    "minecraft:cyan_carpet",
-    "minecraft:cyan_concrete"
+    "minecraft:cyan_carpet"
   ]
 }

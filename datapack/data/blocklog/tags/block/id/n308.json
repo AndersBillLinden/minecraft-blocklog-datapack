@@ -1,7 +1,5 @@
 {
   "values": [
-    "minecraft:peony",
-    "minecraft:petrified_oak_slab",
     "minecraft:piglin_head",
     "minecraft:piglin_wall_head",
     "minecraft:pink_banner",
@@ -9,6 +7,8 @@
     "minecraft:pink_candle",
     "minecraft:pink_candle_cake",
     "minecraft:pink_carpet",
-    "minecraft:pink_concrete"
+    "minecraft:pink_concrete",
+    "minecraft:pink_concrete_powder",
+    "minecraft:pink_concrete_slab"
   ]
 }

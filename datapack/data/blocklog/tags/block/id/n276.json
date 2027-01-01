@@ -1,9 +1,5 @@
 {
   "values": [
-    "minecraft:oak_fence",
-    "minecraft:oak_fence_gate",
-    "minecraft:oak_hanging_sign",
-    "minecraft:oak_leaves",
     "minecraft:oak_log",
     "minecraft:oak_planks",
     "minecraft:oak_pressure_plate",
@@ -19,6 +15,10 @@
     "minecraft:observer",
     "minecraft:obsidian",
     "minecraft:ochre_froglight",
-    "minecraft:open_eyeblossom"
+    "minecraft:open_eyeblossom",
+    "minecraft:orange_banner",
+    "minecraft:orange_bed",
+    "minecraft:orange_candle",
+    "minecraft:orange_candle_cake"
   ]
 }

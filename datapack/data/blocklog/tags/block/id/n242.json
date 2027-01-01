@@ -1,8 +1,5 @@
 {
   "values": [
-    "minecraft:lime_wool",
-    "minecraft:lime_wool_slab",
-    "minecraft:lime_wool_stairs",
     "minecraft:lodestone",
     "minecraft:loom",
     "minecraft:magenta_banner",
@@ -19,6 +16,9 @@
     "minecraft:magenta_stained_glass",
     "minecraft:magenta_stained_glass_pane",
     "minecraft:magenta_terracotta",
-    "minecraft:magenta_wall_banner"
+    "minecraft:magenta_wall_banner",
+    "minecraft:magenta_wool",
+    "minecraft:magenta_wool_slab",
+    "minecraft:magenta_wool_stairs"
   ]
 }

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:cracked_polished_blackstone_bricks run return 260
-execute if block ~ ~ ~ minecraft:cracked_stone_bricks run return 261
-execute if block ~ ~ ~ minecraft:crafter run return 262
-execute if block ~ ~ ~ minecraft:crafting_table run return 263
-execute if block ~ ~ ~ minecraft:creaking_heart run return 264
+execute if block ~ ~ ~ minecraft:cracked_deepslate_tiles run return 265
+execute if block ~ ~ ~ minecraft:cracked_nether_bricks run return 266
+execute if block ~ ~ ~ minecraft:cracked_polished_blackstone_bricks run return 267
+execute if block ~ ~ ~ minecraft:cracked_stone_bricks run return 268
+execute if block ~ ~ ~ minecraft:crafter run return 269
 return -1

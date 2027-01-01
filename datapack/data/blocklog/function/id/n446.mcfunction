@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:torch run return 1114
-execute if block ~ ~ ~ minecraft:torchflower run return 1115
-execute if block ~ ~ ~ minecraft:torchflower_crop run return 1116
-execute if block ~ ~ ~ minecraft:trapped_chest run return 1117
-execute if block ~ ~ ~ minecraft:trial_spawner run return 1118
+execute if block ~ ~ ~ minecraft:test_instance_block run return 1136
+execute if block ~ ~ ~ minecraft:tinted_glass run return 1137
+execute if block ~ ~ ~ minecraft:tnt run return 1138
+execute if block ~ ~ ~ minecraft:torch run return 1139
+execute if block ~ ~ ~ minecraft:torchflower run return 1140
 return -1

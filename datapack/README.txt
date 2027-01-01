@@ -1,5 +1,5 @@
 BlockLog - logs every block broken or placed to the server log (logs/latest.log)
-Minecraft 26.3, vanilla server. Nothing is shown in chat.
+Minecraft 26.4.1, vanilla server. Nothing is shown in chat.
 
 INSTALL
   1. Stop the server (or keep it running and use /reload in step 3).
@@ -24,7 +24,7 @@ GOOD TO KNOW
   - Survival/adventure breaking uses Minecraft's own mining statistics. Creative mode has none, so there a break
     is detected when the block the player is looking at disappears; a piston or explosion at that moment can
     cause an extra "broke" line for a creative player.
-  - Made for 26.3. A newer Minecraft version may need a rebuilt pack.
+  - Made for 26.4.1. A newer Minecraft version may need a rebuilt pack.
 
 REMOVE
   /function blocklog:uninstall   then delete the zip from the datapacks folder and run /reload.

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:waxed_exposed_copper_bulb run return 1180
-execute if block ~ ~ ~ minecraft:waxed_exposed_copper_chain run return 1181
-execute if block ~ ~ ~ minecraft:waxed_exposed_copper_chest run return 1182
-execute if block ~ ~ ~ minecraft:waxed_exposed_copper_door run return 1183
-execute if block ~ ~ ~ minecraft:waxed_exposed_copper_golem_statue run return 1184
+execute if block ~ ~ ~ minecraft:waxed_exposed_copper run return 1203
+execute if block ~ ~ ~ minecraft:waxed_exposed_copper_bars run return 1204
+execute if block ~ ~ ~ minecraft:waxed_exposed_copper_bulb run return 1205
+execute if block ~ ~ ~ minecraft:waxed_exposed_copper_chain run return 1206
+execute if block ~ ~ ~ minecraft:waxed_exposed_copper_chest run return 1207
 return -1

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:twisting_vines_plant run return 1135
-execute if block ~ ~ ~ minecraft:vault run return 1136
-execute if block ~ ~ ~ minecraft:verdant_froglight run return 1137
-execute if block ~ ~ ~ minecraft:vine run return 1138
-execute if block ~ ~ ~ minecraft:void_air run return 1139
+execute if block ~ ~ ~ minecraft:tuff_wall run return 1157
+execute if block ~ ~ ~ minecraft:turtle_egg run return 1158
+execute if block ~ ~ ~ minecraft:twisting_vines run return 1159
+execute if block ~ ~ ~ minecraft:twisting_vines_plant run return 1160
+execute if block ~ ~ ~ minecraft:vault run return 1161
 return -1

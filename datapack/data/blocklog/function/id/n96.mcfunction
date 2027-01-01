@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:cobbled_deepslate_slab run return 230
-execute if block ~ ~ ~ minecraft:cobbled_deepslate_stairs run return 231
-execute if block ~ ~ ~ minecraft:cobbled_deepslate_wall run return 232
-execute if block ~ ~ ~ minecraft:cobblestone run return 233
-execute if block ~ ~ ~ minecraft:cobblestone_slab run return 234
+execute if block ~ ~ ~ minecraft:coal_ore run return 234
+execute if block ~ ~ ~ minecraft:coarse_dirt run return 235
+execute if block ~ ~ ~ minecraft:cobbled_deepslate run return 236
+execute if block ~ ~ ~ minecraft:cobbled_deepslate_slab run return 237
+execute if block ~ ~ ~ minecraft:cobbled_deepslate_stairs run return 238
 return -1

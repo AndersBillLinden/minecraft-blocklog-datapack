@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:oxidized_copper_chain run return 728
-execute if block ~ ~ ~ minecraft:oxidized_copper_chest run return 729
-execute if block ~ ~ ~ minecraft:oxidized_copper_door run return 730
-execute if block ~ ~ ~ minecraft:oxidized_copper_golem_statue run return 731
-execute if block ~ ~ ~ minecraft:oxidized_copper_grate run return 732
+execute if block ~ ~ ~ minecraft:oxidized_copper_lantern run return 742
+execute if block ~ ~ ~ minecraft:oxidized_copper_trapdoor run return 743
+execute if block ~ ~ ~ minecraft:oxidized_cut_copper run return 744
+execute if block ~ ~ ~ minecraft:oxidized_cut_copper_slab run return 745
+execute if block ~ ~ ~ minecraft:oxidized_cut_copper_stairs run return 746
 return -1

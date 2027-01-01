@@ -1,10 +1,5 @@
 {
   "values": [
-    "minecraft:oxeye_daisy",
-    "minecraft:oxidized_chiseled_copper",
-    "minecraft:oxidized_copper",
-    "minecraft:oxidized_copper_bars",
-    "minecraft:oxidized_copper_bulb",
     "minecraft:oxidized_copper_chain",
     "minecraft:oxidized_copper_chest",
     "minecraft:oxidized_copper_door",
@@ -17,6 +12,10 @@
     "minecraft:oxidized_cut_copper_stairs",
     "minecraft:oxidized_lightning_rod",
     "minecraft:packed_ice",
+    "minecraft:packed_ice_brick_slab",
+    "minecraft:packed_ice_brick_stairs",
+    "minecraft:packed_ice_brick_wall",
+    "minecraft:packed_ice_bricks",
     "minecraft:packed_mud",
     "minecraft:pale_hanging_moss",
     "minecraft:pale_moss_block",
@@ -39,6 +38,8 @@
     "minecraft:pale_oak_wall_hanging_sign",
     "minecraft:pale_oak_wall_sign",
     "minecraft:pale_oak_wood",
-    "minecraft:pearlescent_froglight"
+    "minecraft:pearlescent_froglight",
+    "minecraft:peony",
+    "minecraft:petrified_oak_slab"
   ]
 }

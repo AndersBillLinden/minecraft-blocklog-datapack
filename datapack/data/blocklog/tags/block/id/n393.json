@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:repeater",
+    "minecraft:repeating_command_block",
     "minecraft:resin_block",
     "minecraft:resin_brick_slab",
-    "minecraft:resin_brick_stairs",
-    "minecraft:resin_brick_wall",
-    "minecraft:resin_bricks"
+    "minecraft:resin_brick_stairs"
   ]
 }

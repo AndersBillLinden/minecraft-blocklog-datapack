@@ -1,5 +1,8 @@
 {
   "values": [
+    "minecraft:tube_coral_block",
+    "minecraft:tube_coral_fan",
+    "minecraft:tube_coral_wall_fan",
     "minecraft:tuff",
     "minecraft:tuff_brick_slab",
     "minecraft:tuff_brick_stairs",
@@ -16,9 +19,6 @@
     "minecraft:vine",
     "minecraft:void_air",
     "minecraft:wall_torch",
-    "minecraft:warped_button",
-    "minecraft:warped_door",
-    "minecraft:warped_fence",
-    "minecraft:warped_fence_gate"
+    "minecraft:warped_button"
   ]
 }

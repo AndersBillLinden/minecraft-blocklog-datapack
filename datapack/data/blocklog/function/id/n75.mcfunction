@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:cauldron run return 175
-execute if block ~ ~ ~ minecraft:cave_air run return 176
-execute if block ~ ~ ~ minecraft:cave_vines run return 177
-execute if block ~ ~ ~ minecraft:cave_vines_plant run return 178
-execute if block ~ ~ ~ minecraft:chain_command_block run return 179
+execute if block ~ ~ ~ minecraft:cartography_table run return 178
+execute if block ~ ~ ~ minecraft:carved_pumpkin run return 179
+execute if block ~ ~ ~ minecraft:cauldron run return 180
+execute if block ~ ~ ~ minecraft:cave_air run return 181
+execute if block ~ ~ ~ minecraft:cave_vines run return 182
 return -1

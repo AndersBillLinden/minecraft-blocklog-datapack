@@ -9,7 +9,7 @@ below the world and kills it:
 Block/item registries and the data pack format are read from misode/mcmeta
 (an automated mirror of Mojang's data generator output).
 
-    python generate.py                 # 26.3 (default)
+    python generate.py                 # 26.4.1 (default)
     python generate.py --version 26.4-snapshot-10
 
 Output: datapack/ (the pack as a folder, committed) and dist/blocklog-<version>.zip (ignored)
@@ -24,6 +24,7 @@ NS = "blocklog"
 LEAF_SIZE = 8          # blocks per leaf function in the block-id search tree
 RAY_STEPS = 60         # 0.1 block per step -> ~6 blocks of reach from the eyes
 SWEEP_TICKS = 20       # full statistics sweep interval for survival players
+LEGACY_NUMBERED = 1286 # BlockLog 1.0.0 (MC 26.3) had objectives bl.m.0 .. bl.m.1285
 
 # Blocks that never need a "mined" statistic objective.
 UNMINEABLE = {"air", "cave_air", "void_air", "water", "lava", "bubble_column",
@@ -51,7 +52,7 @@ def fetch(version: str, path: str):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default="26.3")
+    ap.add_argument("--version", default="26.4.1")
     here = Path(__file__).parent
     ap.add_argument("--pack-dir", default=str(here / "datapack"), help="where the pack folder is written")
     ap.add_argument("--dist-dir", default=str(here / "dist"), help="where the zip is written")
@@ -101,7 +102,10 @@ def main():
     fn("load", [
         "# BlockLog: set up scoreboards and the block name table",
         *[f"scoreboard objectives add {o} dummy" for o in dummies],
-        *[f"scoreboard objectives add bl.m.{idx[b]} minecraft.mined:minecraft.{b}" for b in mined],
+        "# One-time cleanup: pack 1.0.0 (MC 26.3) numbered these objectives by position in the block list,",
+        "# which shifts whenever Mojang adds blocks. They are now named after the block (bl.m.stone).",
+        f"execute unless score #schema bl matches 2.. run function {NS}:migrate",
+        *[f"scoreboard objectives add bl.m.{b} minecraft.mined:minecraft.{b}" for b in mined],
         "data modify storage blocklog:data blocks set value " + json.dumps([mc(b) for b in blocks]),
         "execute unless data storage blocklog:config ignored run data modify storage blocklog:config ignored set value []",
         "scoreboard players set #fluid bl 0",
@@ -127,13 +131,18 @@ def main():
         'execute unless data storage blocklog:config ignored[0] run return run tellraw @s {"text":"BlockLog: nobody is ignored","color":"gray"}',
         'tellraw @s [{"text":"BlockLog ignores: ","color":"gray"},{"nbt":"ignored[].name","storage":"blocklog:config","separator":", ","color":"white"}]',
     ])
+    legacy = [f"scoreboard objectives remove bl.m.{i}" for i in range(LEGACY_NUMBERED)]
+    fn("migrate", ["# remove the numbered mining objectives of BlockLog 1.0.0", *legacy,
+                   "scoreboard players set #schema bl 2"])
     fn("discard", ["# ignored player: throw away mining statistics so nothing is logged later",
-                   *[f"scoreboard players set @s bl.m.{idx[b]} 0" for b in mined],
+                   *[f"scoreboard players set @s bl.m.{b} 0" for b in mined],
                    "scoreboard players set @s bl.hit 0"])
     fn("uninstall", [
         "# Removes all BlockLog scoreboards and storage. Then disable the pack with /datapack disable",
         *[f"scoreboard objectives remove {o}" for o in dummies],
-        *[f"scoreboard objectives remove bl.m.{idx[b]}" for b in mined],
+        *[f"scoreboard objectives remove bl.m.{b}" for b in mined],
+        *legacy,
+        "scoreboard players reset #schema bl",
         "data remove storage blocklog:data blocks",
         "data remove storage blocklog:log args",
         "data remove storage blocklog:tmp pos",
@@ -284,11 +293,11 @@ def main():
     fn("break/vanished_at", [
         f"$execute positioned $(x) $(y) $(z) if block ~ ~ ~ #{NS}:ray_pass run scoreboard players set #vanished bl 1",
     ])
-    fn("break/scan", [f"execute if score @s bl.m.{idx[b]} matches 1.. run function {NS}:break/mined {{i:{idx[b]}}}"
+    fn("break/scan", [f"execute if score @s bl.m.{b} matches 1.. run function {NS}:break/mined {{i:{idx[b]},b:\"{b}\"}}"
                       for b in mined])
     fn("break/mined", [
-        "$scoreboard players operation #count bl = @s bl.m.$(i)",
-        "$scoreboard players set @s bl.m.$(i) 0",
+        "$scoreboard players operation #count bl = @s bl.m.$(b)",
+        "$scoreboard players set @s bl.m.$(b) 0",
         'data modify storage blocklog:log args set value {action:"broke",block:"unknown",extra:"",note:""}',
         "$data modify storage blocklog:log args.id set value $(i)",
         f"execute if score #count bl matches 2.. run function {NS}:log/count",

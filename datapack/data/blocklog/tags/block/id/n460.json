@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:warped_door",
+    "minecraft:warped_fence",
+    "minecraft:warped_fence_gate",
     "minecraft:warped_fungus",
-    "minecraft:warped_hanging_sign",
-    "minecraft:warped_hyphae",
-    "minecraft:warped_nylium",
-    "minecraft:warped_planks"
+    "minecraft:warped_hanging_sign"
   ]
 }

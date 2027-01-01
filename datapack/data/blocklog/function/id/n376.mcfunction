@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:red_concrete run return 938
-execute if block ~ ~ ~ minecraft:red_concrete_powder run return 939
-execute if block ~ ~ ~ minecraft:red_concrete_slab run return 940
-execute if block ~ ~ ~ minecraft:red_concrete_stairs run return 941
-execute if block ~ ~ ~ minecraft:red_glazed_terracotta run return 942
+execute if block ~ ~ ~ minecraft:red_candle_cake run return 957
+execute if block ~ ~ ~ minecraft:red_carpet run return 958
+execute if block ~ ~ ~ minecraft:red_concrete run return 959
+execute if block ~ ~ ~ minecraft:red_concrete_powder run return 960
+execute if block ~ ~ ~ minecraft:red_concrete_slab run return 961
 return -1

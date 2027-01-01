@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:comparator run return 240
-execute if block ~ ~ ~ minecraft:composter run return 241
-execute if block ~ ~ ~ minecraft:conduit run return 242
-execute if block ~ ~ ~ minecraft:copper_bars run return 243
-execute if block ~ ~ ~ minecraft:copper_block run return 244
+execute if block ~ ~ ~ minecraft:cocoa run return 245
+execute if block ~ ~ ~ minecraft:command_block run return 246
+execute if block ~ ~ ~ minecraft:comparator run return 247
+execute if block ~ ~ ~ minecraft:composter run return 248
+execute if block ~ ~ ~ minecraft:conduit run return 249
 return -1

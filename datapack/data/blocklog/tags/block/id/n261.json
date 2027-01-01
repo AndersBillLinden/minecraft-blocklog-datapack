@@ -1,8 +1,5 @@
 {
   "values": [
-    "minecraft:mangrove_wall_sign",
-    "minecraft:mangrove_wood",
-    "minecraft:medium_amethyst_bud",
     "minecraft:melon",
     "minecraft:melon_stem",
     "minecraft:moss_block",
@@ -19,6 +16,9 @@
     "minecraft:mud",
     "minecraft:mud_brick_slab",
     "minecraft:mud_brick_stairs",
-    "minecraft:mud_brick_wall"
+    "minecraft:mud_brick_wall",
+    "minecraft:mud_bricks",
+    "minecraft:muddy_mangrove_roots",
+    "minecraft:mushroom_stem"
   ]
 }

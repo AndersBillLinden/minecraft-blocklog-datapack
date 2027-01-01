@@ -1,6 +1,7 @@
-execute if block ~ ~ ~ minecraft:poplar_pressure_plate run return 838
-execute if block ~ ~ ~ minecraft:poplar_sapling run return 839
-execute if block ~ ~ ~ minecraft:poplar_shelf run return 840
-execute if block ~ ~ ~ minecraft:poplar_sign run return 841
-execute if block ~ ~ ~ minecraft:poplar_slab run return 842
+execute if block ~ ~ ~ minecraft:poplar_fence run return 854
+execute if block ~ ~ ~ minecraft:poplar_fence_gate run return 855
+execute if block ~ ~ ~ minecraft:poplar_hanging_sign run return 856
+execute if block ~ ~ ~ minecraft:poplar_log run return 857
+execute if block ~ ~ ~ minecraft:poplar_planks run return 858
+execute if block ~ ~ ~ minecraft:poplar_pressure_plate run return 859
 return -1

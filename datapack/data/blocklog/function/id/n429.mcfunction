@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:stripped_cherry_log run return 1069
-execute if block ~ ~ ~ minecraft:stripped_cherry_wood run return 1070
-execute if block ~ ~ ~ minecraft:stripped_crimson_hyphae run return 1071
-execute if block ~ ~ ~ minecraft:stripped_crimson_stem run return 1072
-execute if block ~ ~ ~ minecraft:stripped_dark_oak_log run return 1073
+execute if block ~ ~ ~ minecraft:stripped_acacia_wood run return 1090
+execute if block ~ ~ ~ minecraft:stripped_bamboo_block run return 1091
+execute if block ~ ~ ~ minecraft:stripped_birch_log run return 1092
+execute if block ~ ~ ~ minecraft:stripped_birch_wood run return 1093
+execute if block ~ ~ ~ minecraft:stripped_cherry_log run return 1094
 return -1

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:polished_blackstone_bricks run return 803
-execute if block ~ ~ ~ minecraft:polished_blackstone_button run return 804
-execute if block ~ ~ ~ minecraft:polished_blackstone_pressure_plate run return 805
-execute if block ~ ~ ~ minecraft:polished_blackstone_slab run return 806
-execute if block ~ ~ ~ minecraft:polished_blackstone_stairs run return 807
+execute if block ~ ~ ~ minecraft:polished_blackstone_slab run return 819
+execute if block ~ ~ ~ minecraft:polished_blackstone_stairs run return 820
+execute if block ~ ~ ~ minecraft:polished_blackstone_wall run return 821
+execute if block ~ ~ ~ minecraft:polished_calcite run return 822
+execute if block ~ ~ ~ minecraft:polished_calcite_brick_slab run return 823
 return -1

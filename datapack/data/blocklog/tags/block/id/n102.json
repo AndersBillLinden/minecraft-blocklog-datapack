@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:cocoa",
+    "minecraft:command_block",
     "minecraft:comparator",
     "minecraft:composter",
-    "minecraft:conduit",
-    "minecraft:copper_bars",
-    "minecraft:copper_block"
+    "minecraft:conduit"
   ]
 }

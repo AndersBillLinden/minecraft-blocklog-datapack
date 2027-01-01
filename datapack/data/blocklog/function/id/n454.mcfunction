@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:tuff_slab run return 1130
-execute if block ~ ~ ~ minecraft:tuff_stairs run return 1131
-execute if block ~ ~ ~ minecraft:tuff_wall run return 1132
-execute if block ~ ~ ~ minecraft:turtle_egg run return 1133
-execute if block ~ ~ ~ minecraft:twisting_vines run return 1134
+execute if block ~ ~ ~ minecraft:tuff_brick_stairs run return 1152
+execute if block ~ ~ ~ minecraft:tuff_brick_wall run return 1153
+execute if block ~ ~ ~ minecraft:tuff_bricks run return 1154
+execute if block ~ ~ ~ minecraft:tuff_slab run return 1155
+execute if block ~ ~ ~ minecraft:tuff_stairs run return 1156
 return -1

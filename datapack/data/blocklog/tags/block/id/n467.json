@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:waxed_chiseled_copper",
+    "minecraft:waxed_copper_bars",
     "minecraft:waxed_copper_block",
     "minecraft:waxed_copper_bulb",
     "minecraft:waxed_copper_chain",
@@ -7,8 +9,6 @@
     "minecraft:waxed_copper_door",
     "minecraft:waxed_copper_golem_statue",
     "minecraft:waxed_copper_grate",
-    "minecraft:waxed_copper_lantern",
-    "minecraft:waxed_copper_trapdoor",
-    "minecraft:waxed_cut_copper"
+    "minecraft:waxed_copper_lantern"
   ]
 }

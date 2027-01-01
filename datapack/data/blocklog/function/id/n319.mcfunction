@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:podzol run return 793
-execute if block ~ ~ ~ minecraft:pointed_dripstone run return 794
-execute if block ~ ~ ~ minecraft:polished_andesite run return 795
-execute if block ~ ~ ~ minecraft:polished_andesite_slab run return 796
-execute if block ~ ~ ~ minecraft:polished_andesite_stairs run return 797
+execute if block ~ ~ ~ minecraft:polished_andesite run return 808
+execute if block ~ ~ ~ minecraft:polished_andesite_slab run return 809
+execute if block ~ ~ ~ minecraft:polished_andesite_stairs run return 810
+execute if block ~ ~ ~ minecraft:polished_basalt run return 811
+execute if block ~ ~ ~ minecraft:polished_blackstone run return 812
 return -1

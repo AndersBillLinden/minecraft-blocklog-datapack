@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:polished_blackstone_wall run return 808
-execute if block ~ ~ ~ minecraft:polished_cinnabar run return 809
-execute if block ~ ~ ~ minecraft:polished_cinnabar_slab run return 810
-execute if block ~ ~ ~ minecraft:polished_cinnabar_stairs run return 811
-execute if block ~ ~ ~ minecraft:polished_cinnabar_wall run return 812
+execute if block ~ ~ ~ minecraft:polished_calcite_brick_stairs run return 824
+execute if block ~ ~ ~ minecraft:polished_calcite_brick_wall run return 825
+execute if block ~ ~ ~ minecraft:polished_calcite_bricks run return 826
+execute if block ~ ~ ~ minecraft:polished_calcite_slab run return 827
+execute if block ~ ~ ~ minecraft:polished_calcite_stairs run return 828
 return -1

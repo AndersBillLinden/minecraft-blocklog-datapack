@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:cocoa",
+    "minecraft:command_block",
     "minecraft:comparator",
     "minecraft:composter",
     "minecraft:conduit",
@@ -38,7 +40,6 @@
     "minecraft:crimson_planks",
     "minecraft:crimson_pressure_plate",
     "minecraft:crimson_roots",
-    "minecraft:crimson_shelf",
-    "minecraft:crimson_sign"
+    "minecraft:crimson_shelf"
   ]
 }

@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:rose_bush",
+    "minecraft:sand",
     "minecraft:sandstone",
     "minecraft:sandstone_slab",
     "minecraft:sandstone_stairs",
@@ -7,8 +9,6 @@
     "minecraft:scaffolding",
     "minecraft:sculk",
     "minecraft:sculk_catalyst",
-    "minecraft:sculk_sensor",
-    "minecraft:sculk_shrieker",
-    "minecraft:sculk_vein"
+    "minecraft:sculk_sensor"
   ]
 }

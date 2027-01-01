@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:spruce_button run return 1034
-execute if block ~ ~ ~ minecraft:spruce_door run return 1035
-execute if block ~ ~ ~ minecraft:spruce_fence run return 1036
-execute if block ~ ~ ~ minecraft:spruce_fence_gate run return 1037
-execute if block ~ ~ ~ minecraft:spruce_hanging_sign run return 1038
+execute if block ~ ~ ~ minecraft:soul_torch run return 1054
+execute if block ~ ~ ~ minecraft:soul_wall_torch run return 1055
+execute if block ~ ~ ~ minecraft:spawner run return 1056
+execute if block ~ ~ ~ minecraft:sponge run return 1057
+execute if block ~ ~ ~ minecraft:spore_blossom run return 1058
 return -1

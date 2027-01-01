@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:polished_sulfur run return 823
-execute if block ~ ~ ~ minecraft:polished_sulfur_slab run return 824
-execute if block ~ ~ ~ minecraft:polished_sulfur_stairs run return 825
-execute if block ~ ~ ~ minecraft:polished_sulfur_wall run return 826
-execute if block ~ ~ ~ minecraft:polished_tuff run return 827
+execute if block ~ ~ ~ minecraft:polished_diorite_slab run return 839
+execute if block ~ ~ ~ minecraft:polished_diorite_stairs run return 840
+execute if block ~ ~ ~ minecraft:polished_granite run return 841
+execute if block ~ ~ ~ minecraft:polished_granite_slab run return 842
+execute if block ~ ~ ~ minecraft:polished_granite_stairs run return 843
 return -1

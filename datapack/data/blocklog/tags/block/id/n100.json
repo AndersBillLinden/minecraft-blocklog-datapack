@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:cocoa",
+    "minecraft:command_block",
     "minecraft:comparator",
     "minecraft:composter",
     "minecraft:conduit",
@@ -17,8 +19,6 @@
     "minecraft:copper_trapdoor",
     "minecraft:copper_wall_torch",
     "minecraft:cornflower",
-    "minecraft:cracked_deepslate_bricks",
-    "minecraft:cracked_deepslate_tiles",
-    "minecraft:cracked_nether_bricks"
+    "minecraft:cracked_deepslate_bricks"
   ]
 }

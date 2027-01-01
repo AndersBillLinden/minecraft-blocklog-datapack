@@ -1,11 +1,16 @@
 {
   "values": [
-    "minecraft:polished_blackstone_bricks",
-    "minecraft:polished_blackstone_button",
-    "minecraft:polished_blackstone_pressure_plate",
     "minecraft:polished_blackstone_slab",
     "minecraft:polished_blackstone_stairs",
     "minecraft:polished_blackstone_wall",
+    "minecraft:polished_calcite",
+    "minecraft:polished_calcite_brick_slab",
+    "minecraft:polished_calcite_brick_stairs",
+    "minecraft:polished_calcite_brick_wall",
+    "minecraft:polished_calcite_bricks",
+    "minecraft:polished_calcite_slab",
+    "minecraft:polished_calcite_stairs",
+    "minecraft:polished_calcite_wall",
     "minecraft:polished_cinnabar",
     "minecraft:polished_cinnabar_slab",
     "minecraft:polished_cinnabar_stairs",
@@ -35,10 +40,6 @@
     "minecraft:poplar_hanging_sign",
     "minecraft:poplar_log",
     "minecraft:poplar_planks",
-    "minecraft:poplar_pressure_plate",
-    "minecraft:poplar_sapling",
-    "minecraft:poplar_shelf",
-    "minecraft:poplar_sign",
-    "minecraft:poplar_slab"
+    "minecraft:poplar_pressure_plate"
   ]
 }

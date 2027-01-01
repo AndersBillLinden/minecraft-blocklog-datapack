@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:potted_brown_mushroom run return 858
-execute if block ~ ~ ~ minecraft:potted_cactus run return 859
-execute if block ~ ~ ~ minecraft:potted_cherry_sapling run return 860
-execute if block ~ ~ ~ minecraft:potted_closed_eyeblossom run return 861
-execute if block ~ ~ ~ minecraft:potted_cornflower run return 862
+execute if block ~ ~ ~ minecraft:potted_azure_bluet run return 875
+execute if block ~ ~ ~ minecraft:potted_bamboo run return 876
+execute if block ~ ~ ~ minecraft:potted_birch_sapling run return 877
+execute if block ~ ~ ~ minecraft:potted_blue_orchid run return 878
+execute if block ~ ~ ~ minecraft:potted_brown_mushroom run return 879
 return -1

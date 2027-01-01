@@ -1,5 +1,6 @@
 {
   "values": [
+    "minecraft:dark_oak_log",
     "minecraft:dark_oak_planks",
     "minecraft:dark_oak_pressure_plate",
     "minecraft:dark_oak_sapling",
@@ -79,6 +80,7 @@
     "minecraft:end_portal_frame",
     "minecraft:end_rod",
     "minecraft:end_stone",
-    "minecraft:end_stone_brick_slab"
+    "minecraft:end_stone_brick_slab",
+    "minecraft:end_stone_brick_stairs"
   ]
 }

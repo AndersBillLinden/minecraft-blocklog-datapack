@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:hopper run return 492
-execute if block ~ ~ ~ minecraft:horn_coral run return 493
-execute if block ~ ~ ~ minecraft:horn_coral_block run return 494
-execute if block ~ ~ ~ minecraft:horn_coral_fan run return 495
-execute if block ~ ~ ~ minecraft:horn_coral_wall_fan run return 496
+execute if block ~ ~ ~ minecraft:horn_coral_block run return 501
+execute if block ~ ~ ~ minecraft:horn_coral_fan run return 502
+execute if block ~ ~ ~ minecraft:horn_coral_wall_fan run return 503
+execute if block ~ ~ ~ minecraft:ice run return 504
+execute if block ~ ~ ~ minecraft:ice_crystal run return 505
 return -1

@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:stripped_pale_oak_log",
+    "minecraft:stripped_pale_oak_wood",
+    "minecraft:stripped_poplar_log",
     "minecraft:stripped_poplar_wood",
-    "minecraft:stripped_spruce_log",
-    "minecraft:stripped_spruce_wood",
-    "minecraft:stripped_warped_hyphae",
-    "minecraft:stripped_warped_stem"
+    "minecraft:stripped_spruce_log"
   ]
 }

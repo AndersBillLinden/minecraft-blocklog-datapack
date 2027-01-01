@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:potted_poplar_sapling",
+    "minecraft:potted_poppy",
+    "minecraft:potted_red_mushroom",
     "minecraft:potted_red_tulip",
-    "minecraft:potted_spruce_sapling",
-    "minecraft:potted_torchflower",
-    "minecraft:potted_warped_fungus",
-    "minecraft:potted_warped_roots"
+    "minecraft:potted_spruce_sapling"
   ]
 }

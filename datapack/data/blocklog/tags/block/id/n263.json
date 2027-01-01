@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:mangrove_wall_sign",
-    "minecraft:mangrove_wood",
-    "minecraft:medium_amethyst_bud",
     "minecraft:melon",
-    "minecraft:melon_stem"
+    "minecraft:melon_stem",
+    "minecraft:moss_block",
+    "minecraft:moss_carpet",
+    "minecraft:mossy_cobblestone"
   ]
 }

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:tuff run return 1125
-execute if block ~ ~ ~ minecraft:tuff_brick_slab run return 1126
-execute if block ~ ~ ~ minecraft:tuff_brick_stairs run return 1127
-execute if block ~ ~ ~ minecraft:tuff_brick_wall run return 1128
-execute if block ~ ~ ~ minecraft:tuff_bricks run return 1129
+execute if block ~ ~ ~ minecraft:tube_coral_block run return 1147
+execute if block ~ ~ ~ minecraft:tube_coral_fan run return 1148
+execute if block ~ ~ ~ minecraft:tube_coral_wall_fan run return 1149
+execute if block ~ ~ ~ minecraft:tuff run return 1150
+execute if block ~ ~ ~ minecraft:tuff_brick_slab run return 1151
 return -1

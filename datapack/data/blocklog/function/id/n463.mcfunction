@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:warped_stairs run return 1155
-execute if block ~ ~ ~ minecraft:warped_stem run return 1156
-execute if block ~ ~ ~ minecraft:warped_trapdoor run return 1157
-execute if block ~ ~ ~ minecraft:warped_wall_hanging_sign run return 1158
-execute if block ~ ~ ~ minecraft:warped_wall_sign run return 1159
+execute if block ~ ~ ~ minecraft:warped_shelf run return 1177
+execute if block ~ ~ ~ minecraft:warped_sign run return 1178
+execute if block ~ ~ ~ minecraft:warped_slab run return 1179
+execute if block ~ ~ ~ minecraft:warped_stairs run return 1180
+execute if block ~ ~ ~ minecraft:warped_stem run return 1181
 return -1

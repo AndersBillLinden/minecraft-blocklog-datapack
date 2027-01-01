@@ -1,5 +1,6 @@
 {
   "values": [
+    "minecraft:dark_oak_log",
     "minecraft:dark_oak_planks",
     "minecraft:dark_oak_pressure_plate",
     "minecraft:dark_oak_sapling",
@@ -18,7 +19,6 @@
     "minecraft:dead_brain_coral",
     "minecraft:dead_brain_coral_block",
     "minecraft:dead_brain_coral_fan",
-    "minecraft:dead_brain_coral_wall_fan",
-    "minecraft:dead_bubble_coral"
+    "minecraft:dead_brain_coral_wall_fan"
   ]
 }

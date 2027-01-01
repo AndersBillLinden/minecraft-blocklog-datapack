@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:polished_diorite_slab run return 818
-execute if block ~ ~ ~ minecraft:polished_diorite_stairs run return 819
-execute if block ~ ~ ~ minecraft:polished_granite run return 820
-execute if block ~ ~ ~ minecraft:polished_granite_slab run return 821
-execute if block ~ ~ ~ minecraft:polished_granite_stairs run return 822
+execute if block ~ ~ ~ minecraft:polished_deepslate run return 834
+execute if block ~ ~ ~ minecraft:polished_deepslate_slab run return 835
+execute if block ~ ~ ~ minecraft:polished_deepslate_stairs run return 836
+execute if block ~ ~ ~ minecraft:polished_deepslate_wall run return 837
+execute if block ~ ~ ~ minecraft:polished_diorite run return 838
 return -1

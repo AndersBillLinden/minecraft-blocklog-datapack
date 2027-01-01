@@ -1,7 +1,5 @@
 {
   "values": [
-    "minecraft:light_blue_wool_slab",
-    "minecraft:light_blue_wool_stairs",
     "minecraft:light_gray_banner",
     "minecraft:light_gray_bed",
     "minecraft:light_gray_candle",
@@ -19,6 +17,8 @@
     "minecraft:light_gray_wall_banner",
     "minecraft:light_gray_wool",
     "minecraft:light_gray_wool_slab",
-    "minecraft:light_gray_wool_stairs"
+    "minecraft:light_gray_wool_stairs",
+    "minecraft:light_weighted_pressure_plate",
+    "minecraft:lightning_rod"
   ]
 }

@@ -1,8 +1,5 @@
 {
   "values": [
-    "minecraft:mangrove_wall_sign",
-    "minecraft:mangrove_wood",
-    "minecraft:medium_amethyst_bud",
     "minecraft:melon",
     "minecraft:melon_stem",
     "minecraft:moss_block",
@@ -97,6 +94,10 @@
     "minecraft:oxidized_cut_copper_stairs",
     "minecraft:oxidized_lightning_rod",
     "minecraft:packed_ice",
+    "minecraft:packed_ice_brick_slab",
+    "minecraft:packed_ice_brick_stairs",
+    "minecraft:packed_ice_brick_wall",
+    "minecraft:packed_ice_bricks",
     "minecraft:packed_mud",
     "minecraft:pale_hanging_moss",
     "minecraft:pale_moss_block",
@@ -166,6 +167,14 @@
     "minecraft:polished_blackstone_slab",
     "minecraft:polished_blackstone_stairs",
     "minecraft:polished_blackstone_wall",
+    "minecraft:polished_calcite",
+    "minecraft:polished_calcite_brick_slab",
+    "minecraft:polished_calcite_brick_stairs",
+    "minecraft:polished_calcite_brick_wall",
+    "minecraft:polished_calcite_bricks",
+    "minecraft:polished_calcite_slab",
+    "minecraft:polished_calcite_stairs",
+    "minecraft:polished_calcite_wall",
     "minecraft:polished_cinnabar",
     "minecraft:polished_cinnabar_slab",
     "minecraft:polished_cinnabar_stairs",
@@ -318,8 +327,6 @@
     "minecraft:red_stained_glass_pane",
     "minecraft:red_terracotta",
     "minecraft:red_tulip",
-    "minecraft:red_wall_banner",
-    "minecraft:red_wool",
-    "minecraft:red_wool_slab"
+    "minecraft:red_wall_banner"
   ]
 }

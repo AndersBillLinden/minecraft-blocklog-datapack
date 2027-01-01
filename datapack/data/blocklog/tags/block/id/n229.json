@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:light_blue_wool_slab",
-    "minecraft:light_blue_wool_stairs",
     "minecraft:light_gray_banner",
     "minecraft:light_gray_bed",
-    "minecraft:light_gray_candle"
+    "minecraft:light_gray_candle",
+    "minecraft:light_gray_candle_cake",
+    "minecraft:light_gray_carpet"
   ]
 }

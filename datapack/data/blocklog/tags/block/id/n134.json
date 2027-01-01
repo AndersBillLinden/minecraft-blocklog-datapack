@@ -1,5 +1,6 @@
 {
   "values": [
+    "minecraft:dark_oak_log",
     "minecraft:dark_oak_planks",
     "minecraft:dark_oak_pressure_plate",
     "minecraft:dark_oak_sapling",
@@ -8,7 +9,6 @@
     "minecraft:dark_oak_slab",
     "minecraft:dark_oak_stairs",
     "minecraft:dark_oak_trapdoor",
-    "minecraft:dark_oak_wall_hanging_sign",
-    "minecraft:dark_oak_wall_sign"
+    "minecraft:dark_oak_wall_hanging_sign"
   ]
 }

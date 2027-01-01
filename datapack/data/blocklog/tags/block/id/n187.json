@@ -1,7 +1,5 @@
 {
   "values": [
-    "minecraft:gray_stained_glass_pane",
-    "minecraft:gray_terracotta",
     "minecraft:gray_wall_banner",
     "minecraft:gray_wool",
     "minecraft:gray_wool_slab",
@@ -9,6 +7,8 @@
     "minecraft:green_banner",
     "minecraft:green_bed",
     "minecraft:green_candle",
-    "minecraft:green_candle_cake"
+    "minecraft:green_candle_cake",
+    "minecraft:green_carpet",
+    "minecraft:green_concrete"
   ]
 }

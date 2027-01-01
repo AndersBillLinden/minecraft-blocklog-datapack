@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:red_wool",
+    "minecraft:red_wool_slab",
     "minecraft:red_wool_stairs",
     "minecraft:redstone_block",
     "minecraft:redstone_lamp",
@@ -17,8 +19,6 @@
     "minecraft:resin_bricks",
     "minecraft:resin_clump",
     "minecraft:respawn_anchor",
-    "minecraft:rooted_dirt",
-    "minecraft:rose_bush",
-    "minecraft:sand"
+    "minecraft:rooted_dirt"
   ]
 }

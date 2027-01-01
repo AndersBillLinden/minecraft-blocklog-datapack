@@ -1,7 +1,5 @@
 {
   "values": [
-    "minecraft:gold_ore",
-    "minecraft:golden_dandelion",
     "minecraft:granite",
     "minecraft:granite_slab",
     "minecraft:granite_stairs",
@@ -9,6 +7,8 @@
     "minecraft:grass_block",
     "minecraft:gravel",
     "minecraft:gray_banner",
-    "minecraft:gray_bed"
+    "minecraft:gray_bed",
+    "minecraft:gray_candle",
+    "minecraft:gray_candle_cake"
   ]
 }

@@ -11,7 +11,11 @@ A vanilla Minecraft datapack that writes **every block broken or placed** to the
 Each line gives the player, the action, the block ID, the exact block coordinates and the dimension.
 Search for `[BlockLog]` to find them all.
 
-Targets **Minecraft 26.3** (data pack format 121). It was tested on a real 26.3 server.
+Targets **Minecraft 26.4.1** (data pack format 129). It was tested on a real 26.4.1 server. For 26.3, use
+release [v1.0.0](https://github.com/AndersBillLinden/minecraft-blocklog-datapack/releases/tag/v1.0.0).
+
+**Upgrading from v1.0.0:** just replace the zip. The first load removes the old pack's numbered scoreboard
+objectives by itself.
 
 ## Installation
 
@@ -78,8 +82,8 @@ from [misode/mcmeta](https://github.com/misode/mcmeta), an automated mirror of M
 output.
 
 ```sh
-python generate.py                              # Minecraft 26.3 (default)
-python generate.py --version 26.4-snapshot-10   # another version
+python generate.py                              # Minecraft 26.4.1 (default)
+python generate.py --version 26.3               # another version
 ```
 
 Output:
@@ -94,7 +98,7 @@ Don't edit the files in `datapack/` by hand. They are generated, so change `gene
 | Path | Contents |
 |---|---|
 | `generate.py` | the generator: all pack logic lives here |
-| `datapack/pack.mcmeta` | pack metadata (format 121 = Minecraft 26.3) |
+| `datapack/pack.mcmeta` | pack metadata (format 129 = Minecraft 26.4.1) |
 | `datapack/data/blocklog/function/` | the functions: `tick`, `player`, `ray/*`, `break/*`, `place/*`, `log/*`, `id/*` (block-ID search tree) |
 | `datapack/data/blocklog/advancement/` | hidden `placed_block` triggers |
 | `datapack/data/blocklog/tags/block/` | ray pass-through tags and the block-ID search tags |

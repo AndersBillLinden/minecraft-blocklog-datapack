@@ -1,9 +1,9 @@
 {
   "values": [
-    "minecraft:mossy_cobblestone_wall",
-    "minecraft:mossy_stone_brick_slab",
-    "minecraft:mossy_stone_brick_stairs",
     "minecraft:mossy_stone_brick_wall",
-    "minecraft:mossy_stone_bricks"
+    "minecraft:mossy_stone_bricks",
+    "minecraft:moving_piston",
+    "minecraft:mud",
+    "minecraft:mud_brick_slab"
   ]
 }

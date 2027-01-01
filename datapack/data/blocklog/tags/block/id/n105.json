@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:copper_door",
+    "minecraft:copper_golem_statue",
     "minecraft:copper_grate",
     "minecraft:copper_lantern",
-    "minecraft:copper_ore",
-    "minecraft:copper_torch",
-    "minecraft:copper_trapdoor"
+    "minecraft:copper_ore"
   ]
 }

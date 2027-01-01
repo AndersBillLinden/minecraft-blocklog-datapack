@@ -1,6 +1,5 @@
 {
   "values": [
-    "minecraft:end_stone_brick_stairs",
     "minecraft:end_stone_brick_wall",
     "minecraft:end_stone_bricks",
     "minecraft:ender_chest",
@@ -39,6 +38,8 @@
     "minecraft:glass_pane",
     "minecraft:glow_lichen",
     "minecraft:glowstone",
-    "minecraft:gold_block"
+    "minecraft:gold_block",
+    "minecraft:gold_ore",
+    "minecraft:golden_dandelion"
   ]
 }

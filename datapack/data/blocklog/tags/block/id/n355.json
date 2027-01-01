@@ -1,5 +1,8 @@
 {
   "values": [
+    "minecraft:potted_poplar_sapling",
+    "minecraft:potted_poppy",
+    "minecraft:potted_red_mushroom",
     "minecraft:potted_red_tulip",
     "minecraft:potted_spruce_sapling",
     "minecraft:potted_torchflower",
@@ -16,9 +19,6 @@
     "minecraft:prismarine_bricks",
     "minecraft:prismarine_slab",
     "minecraft:prismarine_stairs",
-    "minecraft:prismarine_wall",
-    "minecraft:pumpkin",
-    "minecraft:pumpkin_stem",
-    "minecraft:purple_banner"
+    "minecraft:prismarine_wall"
   ]
 }

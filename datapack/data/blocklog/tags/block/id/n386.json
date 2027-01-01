@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:red_wool",
+    "minecraft:red_wool_slab",
     "minecraft:red_wool_stairs",
     "minecraft:redstone_block",
     "minecraft:redstone_lamp",
@@ -60,6 +62,10 @@
     "minecraft:sniffer_egg",
     "minecraft:snow",
     "minecraft:snow_block",
+    "minecraft:snow_brick_slab",
+    "minecraft:snow_brick_stairs",
+    "minecraft:snow_brick_wall",
+    "minecraft:snow_bricks",
     "minecraft:soul_campfire",
     "minecraft:soul_fire",
     "minecraft:soul_lantern",
@@ -75,10 +81,6 @@
     "minecraft:spruce_fence",
     "minecraft:spruce_fence_gate",
     "minecraft:spruce_hanging_sign",
-    "minecraft:spruce_leaves",
-    "minecraft:spruce_log",
-    "minecraft:spruce_planks",
-    "minecraft:spruce_pressure_plate",
-    "minecraft:spruce_sapling"
+    "minecraft:spruce_leaves"
   ]
 }

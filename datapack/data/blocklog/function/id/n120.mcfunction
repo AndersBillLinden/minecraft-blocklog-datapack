@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:cut_red_sandstone run return 290
-execute if block ~ ~ ~ minecraft:cut_red_sandstone_slab run return 291
-execute if block ~ ~ ~ minecraft:cut_sandstone run return 292
-execute if block ~ ~ ~ minecraft:cut_sandstone_slab run return 293
-execute if block ~ ~ ~ minecraft:cyan_banner run return 294
+execute if block ~ ~ ~ minecraft:cut_copper_stairs run return 296
+execute if block ~ ~ ~ minecraft:cut_red_sandstone run return 297
+execute if block ~ ~ ~ minecraft:cut_red_sandstone_slab run return 298
+execute if block ~ ~ ~ minecraft:cut_sandstone run return 299
+execute if block ~ ~ ~ minecraft:cut_sandstone_slab run return 300
 return -1

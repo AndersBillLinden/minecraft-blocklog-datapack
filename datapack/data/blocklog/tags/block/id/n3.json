@@ -137,6 +137,7 @@
     "minecraft:brick_stairs",
     "minecraft:brick_wall",
     "minecraft:bricks",
+    "minecraft:brittle_ice",
     "minecraft:brown_banner",
     "minecraft:brown_bed",
     "minecraft:brown_candle",
@@ -159,6 +160,8 @@
     "minecraft:brown_wool_stairs",
     "minecraft:bubble_column",
     "minecraft:bubble_coral",
-    "minecraft:bubble_coral_block"
+    "minecraft:bubble_coral_block",
+    "minecraft:bubble_coral_fan",
+    "minecraft:bubble_coral_wall_fan"
   ]
 }

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:stripped_poplar_wood run return 1084
-execute if block ~ ~ ~ minecraft:stripped_spruce_log run return 1085
-execute if block ~ ~ ~ minecraft:stripped_spruce_wood run return 1086
-execute if block ~ ~ ~ minecraft:stripped_warped_hyphae run return 1087
-execute if block ~ ~ ~ minecraft:stripped_warped_stem run return 1088
+execute if block ~ ~ ~ minecraft:stripped_pale_oak_log run return 1106
+execute if block ~ ~ ~ minecraft:stripped_pale_oak_wood run return 1107
+execute if block ~ ~ ~ minecraft:stripped_poplar_log run return 1108
+execute if block ~ ~ ~ minecraft:stripped_poplar_wood run return 1109
+execute if block ~ ~ ~ minecraft:stripped_spruce_log run return 1110
 return -1

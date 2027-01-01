@@ -1,6 +1,5 @@
 {
   "values": [
-    "minecraft:birch_wall_hanging_sign",
     "minecraft:birch_wall_sign",
     "minecraft:birch_wood",
     "minecraft:black_banner",
@@ -39,6 +38,8 @@
     "minecraft:blue_ice",
     "minecraft:blue_orchid",
     "minecraft:blue_shulker_box",
-    "minecraft:blue_stained_glass"
+    "minecraft:blue_stained_glass",
+    "minecraft:blue_stained_glass_pane",
+    "minecraft:blue_terracotta"
   ]
 }

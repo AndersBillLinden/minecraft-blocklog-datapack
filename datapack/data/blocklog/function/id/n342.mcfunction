@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:poppy run return 848
-execute if block ~ ~ ~ minecraft:potatoes run return 849
-execute if block ~ ~ ~ minecraft:potent_sulfur run return 850
-execute if block ~ ~ ~ minecraft:potted_acacia_sapling run return 851
-execute if block ~ ~ ~ minecraft:potted_allium run return 852
+execute if block ~ ~ ~ minecraft:poplar_trapdoor run return 865
+execute if block ~ ~ ~ minecraft:poplar_wall_hanging_sign run return 866
+execute if block ~ ~ ~ minecraft:poplar_wall_sign run return 867
+execute if block ~ ~ ~ minecraft:poplar_wood run return 868
+execute if block ~ ~ ~ minecraft:poppy run return 869
 return -1

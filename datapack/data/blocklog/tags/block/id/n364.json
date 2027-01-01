@@ -1,9 +1,9 @@
 {
   "values": [
+    "minecraft:pumpkin",
+    "minecraft:pumpkin_stem",
+    "minecraft:purple_banner",
     "minecraft:purple_bed",
-    "minecraft:purple_candle",
-    "minecraft:purple_candle_cake",
-    "minecraft:purple_carpet",
-    "minecraft:purple_concrete"
+    "minecraft:purple_candle"
   ]
 }

@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:purple_stained_glass run return 913
-execute if block ~ ~ ~ minecraft:purple_stained_glass_pane run return 914
-execute if block ~ ~ ~ minecraft:purple_terracotta run return 915
-execute if block ~ ~ ~ minecraft:purple_wall_banner run return 916
-execute if block ~ ~ ~ minecraft:purple_wool run return 917
+execute if block ~ ~ ~ minecraft:purple_concrete_stairs run return 931
+execute if block ~ ~ ~ minecraft:purple_glazed_terracotta run return 932
+execute if block ~ ~ ~ minecraft:purple_shulker_box run return 933
+execute if block ~ ~ ~ minecraft:purple_stained_glass run return 934
+execute if block ~ ~ ~ minecraft:purple_stained_glass_pane run return 935
 return -1

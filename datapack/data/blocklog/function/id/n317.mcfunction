@@ -1,6 +1,6 @@
-execute if block ~ ~ ~ minecraft:piston_head run return 788
-execute if block ~ ~ ~ minecraft:pitcher_crop run return 789
-execute if block ~ ~ ~ minecraft:pitcher_plant run return 790
-execute if block ~ ~ ~ minecraft:player_head run return 791
-execute if block ~ ~ ~ minecraft:player_wall_head run return 792
+execute if block ~ ~ ~ minecraft:pitcher_plant run return 803
+execute if block ~ ~ ~ minecraft:player_head run return 804
+execute if block ~ ~ ~ minecraft:player_wall_head run return 805
+execute if block ~ ~ ~ minecraft:podzol run return 806
+execute if block ~ ~ ~ minecraft:pointed_dripstone run return 807
 return -1
